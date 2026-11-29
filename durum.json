@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-11-28T13:12:00Z",
+ "updated_at": "2026-11-29T06:21:36Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-11-28T13:12:00Z",
+  "claude": "2026-11-29T06:21:36Z",
   "chatgpt": "2026-11-27T16:08:57Z"
  },
  "videos": [
@@ -77,12 +77,12 @@
    "video": true,
    "youtube_url": null,
    "ordered_at": "2026-11-25T06:15:29Z",
-   "ready_at": "2026-11-26T06:20:11Z",
+   "ready_at": "2026-11-29T06:20:42Z",
    "approved_at": null,
    "published_at": null,
-   "seconds": 37.1,
-   "bytes": 36134077,
-   "sha256": "3ff489ac3ec4f61a9af126af51252ed024938ab2bc9d3082fd6353ea2c1222dc"
+   "seconds": 37.9,
+   "bytes": 35964145,
+   "sha256": "a0340564153d925ebeac028f6d247d87a0b5900db5355ef89de081b1518d2859"
   },
   {
    "no": 6,
