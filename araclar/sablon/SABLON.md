@@ -29,6 +29,7 @@ Ses, seslendirme aralıkları ve ses düzeyi `make_short.py`'deki işlevlerle ü
 | `headline` | 2–4 kelime | İlk kareden itibaren 1,5 saniye, blok 1 görselinin üstünde büyük yazı. Büyük harfe çevrilir. |
 | `headline_y` | sayı (piksel), varsayılan 480 | Başlığın orta yüksekliği. Başlık görselin ana konusunu kapatıyorsa kaydırmak için. |
 | `label` | `true` ya da metin | Sağ üstte, filigranla aynı hizada küçük yazı; video boyunca. `true` → "AI reconstruction". |
+| `blocks[].say` | metin (isteğe bağlı) | Seslendirilen metin. Varsa ses bundan üretilir, `text` yalnız altyazıda görünür (ör. say "the tenth of August, sixteen twenty-eight", text "10 August 1628"). Cümle sayıları aynı olmalı. Yedek hat (make_short.py) bu alanı bilmez. |
 
 - Başlık en çok üç satıra bölünür. Yazının gerçek genişliği ölçülür; 940 piksele sığan en büyük boyut seçilir
   (en çok 150 px). 120 px'e ulaşan en az satırlı bölme tercih edilir.

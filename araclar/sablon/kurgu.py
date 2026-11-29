@@ -5,7 +5,8 @@ spec.json make_short.py ile aynıdır: {"voice":"am_michael","blocks":[{"image":
   {"map":{...},"image":"2.jpg","text":"..."}, ...]}. Harita bloğu araclar/harita bileşeniyle çizilir.
 İsteğe bağlı: "headline" (ilk kare başlığı: 2–4 kelime, ilk 1,5 saniyede büyük yazı), "headline_y" (başlığın orta
 yüksekliği, piksel; varsayılan 480) ve "label" (sağ üst köşe etiketi; true ise "AI reconstruction"). Bu alanlar
-yoksa çıktı öncekiyle aynıdır.
+yoksa çıktı öncekiyle aynıdır. Blokta isteğe bağlı "say": seslendirilen metin (ör. tarih yazıyla); o zaman "text"
+yalnız altyazıda görünür (ör. "10 August 1628"). İki alanın cümle sayısı aynı olmalı.
 Çıktılar: video.mp4 (tam kalite, ses dahil), rapor.json. Hata olursa sıfırdan farklı kodla çıkar; görev o zaman
 make_short.py ile devam eder. Biçim ve kurallar: araclar/sablon/SABLON.md."""
 import json, os, re, shutil, subprocess, sys
@@ -129,10 +130,14 @@ def main(spec_path, out_dir):
     audio, t, kelimeler, block_starts = [np.zeros(int(ms.LEAD * ms.SR), dtype=np.float32)], ms.LEAD, [], []
     for b in spec["blocks"]:
         block_starts.append(t)
-        for s in ms.sentences(b["text"]):
+        goster = ms.sentences(b["text"])
+        konus = ms.sentences(b["say"]) if b.get("say") else goster
+        if len(konus) != len(goster):
+            sys.exit("say ve text alanlarının cümle sayısı farklı")
+        for s, g in zip(konus, goster):
             a, _ = k.create(s, voice=voice, speed=float(spec.get("speed", 1.0)), lang="en-us")
             a = ms.trim(a).astype(np.float32); d = len(a) / ms.SR
-            kelimeler += kelime_zamanlari(s, t, d, k, a, ms.SR)
+            kelimeler += kelime_zamanlari(g, t, d, k, a, ms.SR)
             audio.append(a); t += d
             audio.append(np.zeros(int(ms.GAP_SENT * ms.SR), dtype=np.float32)); t += ms.GAP_SENT
         extra = ms.GAP_BLOCK - ms.GAP_SENT
