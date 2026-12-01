@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-01T06:20:00Z",
+ "updated_at": "2026-12-01T13:20:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-01T06:20:00Z",
+  "claude": "2026-12-01T13:20:00Z",
   "chatgpt": "2026-11-30T16:53:22Z"
  },
  "videos": [
@@ -118,8 +118,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-01T06:20:00Z",
+  "at": "2026-12-01T13:20:00Z",
   "status": "completed",
-  "reason": "09.10: 05 ve 06 yayında işlendi, önizlemeler depodan kaldırıldı; 07 siparişi açıldı (Vitaspirit, haritalı)"
+  "reason": "16.10: köprüde değişiklik yok; 07 görselleri bekleniyor (ChatGPT 19.00), 05 ve 06 için 48 saat rakamları 2.12 akşam"
  }
 }
