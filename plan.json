@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-01T06:20:00Z",
+ "updated_at": "2026-12-02T06:20:19Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. Altı Shorts yayında (19, 21, 23 ve 30 Kasım); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "07 siparişi açıldı (olay: yük gemisi Boğaz'da yalıya nasıl çarptı, Vitaspirit 2018, haritalı). ChatGPT bu akşam görselleri üretir; video 2 Aralık'ta onaya düşer.",
-   "05 ve 06 30 Kasım'da yayınlandı; 48 saat rakamları 2 Aralık akşamından sonra gelir.",
-   "16 Aralık: biçim kararı (veri 04–13)."
+   "07 onay bekliyor (Vitaspirit, haritalı, ilk kare başlığı): sitede karar, 19.00'a kadar onaylanırsa bu akşam yayınlanır.",
+   "05 ve 06'nın 48 saat rakamları 2 Aralık akşamından sonra gelir.",
+   "08 siparişi 3 Aralık sabahı (süreç: gemi uzatma). 16 Aralık: biçim kararı (veri 04–13)."
   ]
  },
  "calendar": [
