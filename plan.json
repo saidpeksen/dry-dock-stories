@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-02T06:20:19Z",
+ "updated_at": "2026-12-03T06:22:00Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
-  "summary": "Aşama 1. Altı Shorts yayında (19, 21, 23 ve 30 Kasım); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
+  "summary": "Aşama 1. Yedi Shorts yayında (19, 21, 23, 30 Kasım ve 2 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "07 onay bekliyor (Vitaspirit, haritalı, ilk kare başlığı): sitede karar, 19.00'a kadar onaylanırsa bu akşam yayınlanır.",
-   "05 ve 06'nın 48 saat rakamları 2 Aralık akşamından sonra gelir.",
-   "08 siparişi 3 Aralık sabahı (süreç: gemi uzatma). 16 Aralık: biçim kararı (veri 04–13)."
+   "08 siparişi açıldı (süreç: yolcu gemisi neden ikiye kesilir); görseller bu akşam, video 4 Aralık'ta onaya düşer.",
+   "07'nin 48 saat rakamları 4 Aralık akşamından sonra gelir; 05 ve 06'nınki işlendi.",
+   "16 Aralık: biçim kararı (veri 04–13)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-02",
-   "what": "07 (Vitaspirit) onaya düşer; onaylanırsa 19.00'da yayınlanır",
+   "date": "2026-12-04",
+   "what": "08 (yolcu gemisi uzatma) onaya düşer; onaylanırsa 19.00'da yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {
@@ -129,8 +129,8 @@
      "done": true
     },
     {
-     "text": "07 · olay · How Did a Cargo Ship Crash Into a Waterfront Mansion? · Vitaspirit, İstanbul Boğazı 2018 · harita",
-     "done": false
+     "text": "07 · olay · How Did a Cargo Ship Crash Into a Waterfront Mansion? · Vitaspirit, İstanbul Boğazı 2018 · harita (yayınlandı, 2 Aralık)",
+     "done": true
     },
     {
      "text": "08 · süreç · Why Would a Shipyard Cut a Cruise Ship in Half? · gemi uzatma, araya yeni blok",
@@ -316,7 +316,11 @@
    "opening": "Sayı (altmış dört top) ve çelişki; soru biçimi",
    "published": "2026-11-30",
    "youtube_url": "https://youtube.com/shorts/U5bnIQoj6E8",
-   "note": "Tür: olay. Kaza nedeni sorusu. Şablon: evet. Harita: hayır. Tarih altyazısı DT-12 ile düzeltilmiş sürüm."
+   "note": "Tür: olay. Kaza nedeni sorusu. Şablon: evet. Harita: hayır. Tarih altyazısı DT-12 ile düzeltilmiş sürüm. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (yaklaşık 60 saatte). Etkileşimli görüntüleme (48 saat): 4",
+   "views_48h": 6,
+   "viewed_pct": 75.0,
+   "likes": 0,
+   "subscribers": 0
   },
   {
    "no": 6,
@@ -324,7 +328,19 @@
    "opening": "Tek bir an (su gemi altından çekiliyor); soru biçimi",
    "published": "2026-11-30",
    "youtube_url": "https://youtube.com/shorts/Qh3G7D2ySrE",
-   "note": "Tür: süreç. Kuru havuz. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
+   "note": "Tür: süreç. Kuru havuz. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (yaklaşık 60 saatte). Etkileşimli görüntüleme (48 saat): 9",
+   "views_48h": 22,
+   "viewed_pct": 56.2,
+   "likes": 1,
+   "subscribers": 0
+  },
+  {
+   "no": 7,
+   "topic": "How did a cargo ship crash into a waterfront mansion? (Vitaspirit, 2018)",
+   "opening": "Sayı (225 metre çelik) ve tek görüntü; soru biçimi",
+   "published": "2026-12-02",
+   "youtube_url": "https://www.youtube.com/shorts/xg-poYwT7Cw",
+   "note": "Tür: olay. Kaza nedeni. Harita: evet. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi)."
   }
  ],
  "thresholds": [

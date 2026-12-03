@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-02T13:14:09Z",
+ "updated_at": "2026-12-03T06:22:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-02T13:14:09Z",
-  "chatgpt": "2026-12-01T16:02:41Z"
+  "claude": "2026-12-03T06:22:00Z",
+  "chatgpt": "2026-12-03T05:00:54Z"
  },
  "videos": [
   {
@@ -107,22 +107,36 @@
    "topic": "Yük gemisi Boğaz'da yalıya nasıl çarptı (Vitaspirit, 2018)",
    "title": "How Did a Cargo Ship Crash Into a Waterfront Mansion?",
    "hook": "Two hundred and twenty-five metres of steel. And it was heading for a house.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://www.youtube.com/shorts/xg-poYwT7Cw",
    "ordered_at": "2026-12-01T06:17:38Z",
    "ready_at": "2026-12-02T06:20:19Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-02T16:43:42Z",
    "seconds": 39.3,
    "bytes": 32884643,
    "sha256": "d7c0449aa71ab5c2c0aeba53692837f4342752005897f2ea5eda15ed3da8db39"
+  },
+  {
+   "no": 8,
+   "slug": "08-ship-lengthening",
+   "topic": "Tersane bir yolcu gemisini neden ikiye keser (Silver Spirit, 2018)",
+   "title": "Why Would a Shipyard Cut a Cruise Ship in Half?",
+   "hook": "Workers cut a luxury cruise ship straight through the middle. On purpose.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-03T06:18:32Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-02T13:14:09Z",
+  "at": "2026-12-03T06:22:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 07 onay bekliyor; 05 ve 06 için 48 saat rakamları henüz yok"
+  "reason": "09.10: 07 yayında (önizleme kaldırıldı); 05 ve 06 48 saat rakamları işlendi; 08 siparişi açıldı"
  }
 }
