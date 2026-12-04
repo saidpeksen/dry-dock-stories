@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-03T13:16:00Z",
+ "updated_at": "2026-12-04T06:12:20Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-03T13:16:00Z",
-  "chatgpt": "2026-12-03T05:00:54Z"
+  "claude": "2026-12-04T06:12:20Z",
+  "chatgpt": "2026-12-03T16:10:29Z"
  },
  "videos": [
   {
@@ -124,7 +124,7 @@
    "topic": "Tersane bir yolcu gemisini neden ikiye keser (Silver Spirit, 2018)",
    "title": "Why Would a Shipyard Cut a Cruise Ship in Half?",
    "hook": "Workers cut a luxury cruise ship straight through the middle. On purpose.",
-   "stage": "siparis",
+   "stage": "kurgu",
    "video": false,
    "youtube_url": null,
    "ordered_at": "2026-12-03T06:18:32Z",
@@ -135,8 +135,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-03T13:16:00Z",
-  "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 08 görselleri bekleniyor (ChatGPT 19.00)"
+  "at": "2026-12-04T06:12:20Z",
+  "status": "partial",
+  "reason": "09.10: 08'in 5.jpg'si tarife uymadı (eski dört bacalı gemi); kurgulanmadı, yeniden üretim Masa C-66 ile istendi"
  }
 }
