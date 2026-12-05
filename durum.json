@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-04T13:16:00Z",
+ "updated_at": "2026-12-05T06:22:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-04T13:16:00Z",
-  "chatgpt": "2026-12-03T16:10:29Z"
+  "claude": "2026-12-05T06:22:00Z",
+  "chatgpt": "2026-12-04T16:47:54Z"
  },
  "videos": [
   {
@@ -124,10 +124,27 @@
    "topic": "Tersane bir yolcu gemisini neden ikiye keser (Silver Spirit, 2018)",
    "title": "Why Would a Shipyard Cut a Cruise Ship in Half?",
    "hook": "Workers cut a luxury cruise ship straight through the middle. On purpose.",
-   "stage": "kurgu",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-03T06:18:32Z",
+   "ready_at": "2026-12-05T06:19:49Z",
+   "approved_at": null,
+   "published_at": null,
+   "seconds": 40.2,
+   "bytes": 37343550,
+   "sha256": "2acfe4b5bffdb7d2136c5531ace99721590fc771c7ba4d7e3d8fa7f6020e0c78"
+  },
+  {
+   "no": 9,
+   "slug": "09-bath-toys",
+   "topic": "Denize düşen banyo oyuncakları akıntıları nasıl gösterdi (1992)",
+   "title": "How Did Lost Bath Toys Help Map the Ocean?",
+   "hook": "Plastic toy ducks began washing up on remote beaches. And an oceanographer started tracking every one.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-05T06:20:26Z",
    "ready_at": null,
    "approved_at": null,
    "published_at": null
@@ -135,8 +152,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-04T13:16:00Z",
-  "status": "partial",
-  "reason": "16.10: 08'in 5.jpg'si hâlâ eski (tarife uymuyor); yeni görsel gelmedi, kurgulanmadı. Masa C-66 açık; ChatGPT 19.00'da yeniden üretebilir"
+  "at": "2026-12-05T06:22:00Z",
+  "status": "completed",
+  "reason": "09.10: 08 şablonla kurgulandı, onaya sunuldu; 07 48 saat rakamları işlendi; 09 siparişi açıldı (banyo oyuncakları, 1992)"
  }
 }

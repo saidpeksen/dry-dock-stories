@@ -1,21 +1,26 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-04T06:12:20Z",
+ "updated_at": "2026-12-05T06:22:00Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. Yedi Shorts yayında (19, 21, 23, 30 Kasım ve 2 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "08'in görselleri geldi; 5.jpg tarife uymadı, yeniden üretim istendi. Yeni görsel gelince video onaya düşer.",
-   "07'nin 48 saat rakamları 4 Aralık akşamından sonra gelir; 05 ve 06'nınki işlendi.",
+   "08 (yolcu gemisini ikiye kesmek) onay bekliyor; 19.00'a kadar onaylanırsa bu akşam yayınlanır.",
+   "09 (banyo oyuncakları, 1992) siparişi açıldı; görseller bu akşam, video 6 Aralık'ta onaya düşer.",
    "16 Aralık: biçim kararı (veri 04–13)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-04",
-   "what": "08 (yolcu gemisi uzatma) onaya düşer, 5.jpg yeniden üretilirse; onaylanırsa 19.00'da yayınlanır",
+   "date": "2026-12-05",
+   "what": "08 (yolcu gemisi uzatma) onay bekliyor; onaylanırsa 19.00'da yayınlanır",
+   "you": "Videoyu izleyip onaylamak"
+  },
+  {
+   "date": "2026-12-06",
+   "what": "09 (banyo oyuncakları ve okyanus akıntıları) onaya düşer; onaylanırsa 19.00'da yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {
@@ -340,7 +345,12 @@
    "opening": "Sayı (225 metre çelik) ve tek görüntü; soru biçimi",
    "published": "2026-12-02",
    "youtube_url": "https://www.youtube.com/shorts/xg-poYwT7Cw",
-   "note": "Tür: olay. Kaza nedeni. Harita: evet. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi)."
+   "note": "Tür: olay. Kaza nedeni. Harita: evet. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (48,07 saatte). Etkileşimli görüntüleme (48 saat): 30",
+   "views_48h": 59,
+   "viewed_pct": 62.5,
+   "avg_view_pct": 59,
+   "likes": 3,
+   "subscribers": 1
   }
  ],
  "thresholds": [
