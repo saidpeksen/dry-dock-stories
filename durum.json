@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-05T06:22:00Z",
+ "updated_at": "2026-12-05T13:12:14Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-05T06:22:00Z",
+  "claude": "2026-12-05T13:12:14Z",
   "chatgpt": "2026-12-04T16:47:54Z"
  },
  "videos": [
@@ -152,8 +152,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-05T06:22:00Z",
+  "at": "2026-12-05T13:12:14Z",
   "status": "completed",
-  "reason": "09.10: 08 şablonla kurgulandı, onaya sunuldu; 07 48 saat rakamları işlendi; 09 siparişi açıldı (banyo oyuncakları, 1992)"
+  "reason": "16.10: köprüde yeni iş yok; 08 onay bekliyor, 09 görselleri bekleniyor"
  }
 }
