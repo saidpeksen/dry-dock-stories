@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-05T13:12:14Z",
+ "updated_at": "2026-12-06T06:20:52Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-05T13:12:14Z",
-  "chatgpt": "2026-12-04T16:47:54Z"
+  "claude": "2026-12-06T06:20:52Z",
+  "chatgpt": "2026-12-05T16:00:48Z"
  },
  "videos": [
   {
@@ -141,19 +141,22 @@
    "topic": "Denize düşen banyo oyuncakları akıntıları nasıl gösterdi (1992)",
    "title": "How Did Lost Bath Toys Help Map the Ocean?",
    "hook": "Plastic toy ducks began washing up on remote beaches. And an oceanographer started tracking every one.",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-05T06:20:26Z",
-   "ready_at": null,
+   "ready_at": "2026-12-06T06:20:36Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 42.1,
+   "bytes": 35342881,
+   "sha256": "c83647e05337010e1177dc84bdfc6d83bc401f6930912163f73d66ae696c3909"
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-05T13:12:14Z",
+  "at": "2026-12-06T06:20:52Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 08 onay bekliyor, 09 görselleri bekleniyor"
+  "reason": "09.10: 09 şablonla kurgulandı (ilk kare başlığı), onaya sunuldu; 08 onay bekliyor; yeni sipariş yok (2 açık video)"
  }
 }
