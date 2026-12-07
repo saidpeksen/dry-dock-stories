@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-06T13:12:33Z",
+ "updated_at": "2026-12-07T06:17:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-06T13:12:33Z",
-  "chatgpt": "2026-12-05T16:00:48Z"
+  "claude": "2026-12-07T06:17:00Z",
+  "chatgpt": "2026-12-06T16:14:15Z"
  },
  "videos": [
   {
@@ -124,13 +124,13 @@
    "topic": "Tersane bir yolcu gemisini neden ikiye keser (Silver Spirit, 2018)",
    "title": "Why Would a Shipyard Cut a Cruise Ship in Half?",
    "hook": "Workers cut a luxury cruise ship straight through the middle. On purpose.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/3swFZcz-8l4",
    "ordered_at": "2026-12-03T06:18:32Z",
    "ready_at": "2026-12-05T06:19:49Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-06T16:14:15Z",
    "seconds": 40.2,
    "bytes": 37343550,
    "sha256": "2acfe4b5bffdb7d2136c5531ace99721590fc771c7ba4d7e3d8fa7f6020e0c78"
@@ -151,12 +151,26 @@
    "seconds": 42.1,
    "bytes": 35342881,
    "sha256": "c83647e05337010e1177dc84bdfc6d83bc401f6930912163f73d66ae696c3909"
+  },
+  {
+   "no": 10,
+   "slug": "10-side-launch",
+   "topic": "Bazı gemiler neden yandan denize indirilir (Sikuliaq, 2012)",
+   "title": "Why Are Some Ships Launched Sideways?",
+   "hook": "Splash. Why would anyone launch a brand-new ship into a river sideways?",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-07T06:15:25Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-06T13:12:33Z",
+  "at": "2026-12-07T06:17:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 08 ve 09 onay bekliyor; yeni sipariş yok (2 açık video)"
+  "reason": "09.10: 08 yayında işlendi; 10 siparişi açıldı (yandan denize indirme); 09 onay bekliyor"
  }
 }
