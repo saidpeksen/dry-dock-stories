@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-07T13:20:00Z",
+ "updated_at": "2026-12-08T06:27:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-07T13:20:00Z",
-  "chatgpt": "2026-12-06T16:14:15Z"
+  "claude": "2026-12-08T06:27:00Z",
+  "chatgpt": "2026-12-07T16:12:35Z"
  },
  "videos": [
   {
@@ -140,17 +140,17 @@
    "slug": "09-bath-toys",
    "topic": "Denize düşen banyo oyuncakları akıntıları nasıl gösterdi (1992)",
    "title": "How Did Lost Bath Toys Help Map the Ocean?",
-   "hook": "Plastic toy ducks began washing up on remote beaches. And an oceanographer started tracking every one.",
+   "hook": "Plastic toy ducks began washing up on remote beaches. And oceanographers wanted to know how they got there.",
    "stage": "onay",
    "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-05T06:20:26Z",
-   "ready_at": "2026-12-06T06:20:36Z",
+   "ready_at": "2026-12-08T06:27:00Z",
    "approved_at": null,
    "published_at": null,
-   "seconds": 42.1,
-   "bytes": 35342881,
-   "sha256": "c83647e05337010e1177dc84bdfc6d83bc401f6930912163f73d66ae696c3909"
+   "seconds": 43.9,
+   "bytes": 36607328,
+   "sha256": "82cdf9502a4a8ab8abcb4a5cce5553c489ed6a07cd9f04888b3adf7bc8d4f174"
   },
   {
    "no": 10,
@@ -158,19 +158,22 @@
    "topic": "Bazı gemiler neden yandan denize indirilir (Sikuliaq, 2012)",
    "title": "Why Are Some Ships Launched Sideways?",
    "hook": "Splash. Why would anyone launch a brand-new ship into a river sideways?",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-07T06:15:25Z",
-   "ready_at": null,
+   "ready_at": "2026-12-08T06:27:00Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 40.0,
+   "bytes": 38219994,
+   "sha256": "09da15ffcd12faac7b139ddea7a996d640b85013612f83ad95c798e0f6208245"
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-07T13:20:00Z",
+  "at": "2026-12-08T06:27:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 09 onay bekliyor, 10 görselleri bekleniyor"
+  "reason": "09.10: 09 DT-24 ile düzeltildi, yeniden onayda; 10 kurgulandı, onayda; yeni sipariş yok (2 açık video)"
  }
 }
