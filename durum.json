@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T06:16:13Z",
+ "updated_at": "2026-12-10T13:11:45Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-10T06:16:13Z",
+  "claude": "2026-12-10T13:11:45Z",
   "chatgpt": "2026-12-09T16:04:26Z"
  },
  "videos": [
@@ -186,8 +186,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-10T06:16:13Z",
+  "at": "2026-12-10T13:11:45Z",
   "status": "completed",
-  "reason": "09.10: 09 yayında işlendi; 08'in rakamları işlendi; 11 (MOL Comfort) siparişi açıldı; 10 onay bekliyor"
+  "reason": "16.10: köprüde yeni iş yok; 10 onay bekliyor, 11 görselleri bekliyor"
  }
 }
