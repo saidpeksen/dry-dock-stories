@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-09T06:12:41Z",
+ "updated_at": "2026-12-10T06:16:13Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
-  "summary": "Aşama 1. Sekiz Shorts yayında (19, 21, 23, 30 Kasım; 2 ve 6 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
+  "summary": "Aşama 1. Dokuz Shorts yayında (19, 21, 23, 30 Kasım; 2, 6 ve 9 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "09 (düzeltilmiş, DT-24; eski onay geçmez) ve 10 (yandan indirme) onay bekliyor; onaylanan 19.00'da, gün aşırı düzende.",
-   "08'in 48 saat rakamları bekleniyor (09.12 08.00'de Studio oturumu olmadığından okunamadı).",
+   "10 (yandan indirme) onay bekliyor; onaylanırsa 19.00'da yayınlanır.",
+   "11 (MOL Comfort) siparişi açıldı; görseller 10.12 19.00'da, video 11.12'de onaya düşer.",
    "16 Aralık: biçim kararı (veri 04–13)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-09",
-   "what": "09 (düzeltilmiş) ve 10 onay bekliyor; onaylanan 19.00'da yayınlanır",
-   "you": "Videoları izleyip onaylamak"
+   "date": "2026-12-11",
+   "what": "11 (MOL Comfort) onaya düşer; onaylanan 19.00'da yayınlanır",
+   "you": "Videoyu izleyip onaylamak"
   },
   {
    "date": "2026-12-16",
@@ -137,8 +137,8 @@
      "done": true
     },
     {
-     "text": "09 · olay · How Did One Warship Get Built From Two Wrecks? · HMS Zubian 1917",
-     "done": false
+     "text": "09 · olay · How Did Lost Bath Toys Help Map the Ocean? · Kuzey Pasifik 1992 (yayınlandı, 9 Aralık)",
+     "done": true
     },
     {
      "text": "10 · süreç · Why Are Some Ships Launched Sideways? · yandan denize indirme",
@@ -353,7 +353,20 @@
    "opening": "Tek bir eylem ve büküm (On purpose); soru biçimi",
    "published": "2026-12-06",
    "youtube_url": "https://youtube.com/shorts/3swFZcz-8l4",
-   "note": "Tür: süreç. Tersane, gemi uzatma. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
+   "note": "Tür: süreç. Tersane, gemi uzatma. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (yaklaşık 72 saatte). Etkileşimli görüntüleme (48 saat): 23",
+   "views_48h": 122,
+   "viewed_pct": 17.3,
+   "avg_view_pct": 18,
+   "likes": 1,
+   "subscribers": 0
+  },
+  {
+   "no": 9,
+   "topic": "How did lost bath toys help map the ocean? (Kuzey Pasifik, 1992)",
+   "opening": "Tek bir görüntü ve merak; soru biçimi",
+   "published": "2026-12-09",
+   "youtube_url": "https://youtube.com/shorts/17UzF2klUKg",
+   "note": "Tür: olay. Okyanus akıntıları. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. DT-24 ile düzeltilmiş sürüm."
   }
  ],
  "thresholds": [

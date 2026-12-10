@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-09T13:12:20Z",
+ "updated_at": "2026-12-10T06:16:13Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-09T13:12:20Z",
-  "chatgpt": "2026-12-07T16:12:35Z"
+  "claude": "2026-12-10T06:16:13Z",
+  "chatgpt": "2026-12-09T16:04:26Z"
  },
  "videos": [
   {
@@ -141,13 +141,13 @@
    "topic": "Denize düşen banyo oyuncakları akıntıları nasıl gösterdi (1992)",
    "title": "How Did Lost Bath Toys Help Map the Ocean?",
    "hook": "Plastic toy ducks began washing up on remote beaches. And oceanographers wanted to know how they got there.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/17UzF2klUKg",
    "ordered_at": "2026-12-05T06:20:26Z",
    "ready_at": "2026-12-08T06:27:00Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-09T16:02:48Z",
    "seconds": 43.9,
    "bytes": 36607328,
    "sha256": "82cdf9502a4a8ab8abcb4a5cce5553c489ed6a07cd9f04888b3adf7bc8d4f174"
@@ -168,12 +168,26 @@
    "seconds": 40.0,
    "bytes": 38219994,
    "sha256": "09da15ffcd12faac7b139ddea7a996d640b85013612f83ad95c798e0f6208245"
+  },
+  {
+   "no": 11,
+   "slug": "11-mol-comfort",
+   "topic": "Beş yaşındaki konteyner gemisi neden ikiye ayrıldı (MOL Comfort, 2013)",
+   "title": "Why Did a Five-Year-Old Container Ship Snap in Half?",
+   "hook": "A crack opened in the middle of a giant container ship. She was only five years old.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-10T06:15:51Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-09T13:12:20Z",
+  "at": "2026-12-10T06:16:13Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 09 ve 10 onay bekliyor; yeni sipariş yok (2 açık video); 08'in 48 saat rakamı henüz yok"
+  "reason": "09.10: 09 yayında işlendi; 08'in rakamları işlendi; 11 (MOL Comfort) siparişi açıldı; 10 onay bekliyor"
  }
 }
