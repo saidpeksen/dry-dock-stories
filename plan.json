@@ -1,14 +1,14 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-10T06:16:13Z",
+ "updated_at": "2026-12-11T06:30:00Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
-  "summary": "Aşama 1. Dokuz Shorts yayında (19, 21, 23, 30 Kasım; 2, 6 ve 9 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
+  "summary": "Aşama 1. On Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9 ve 10 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "10 (yandan indirme) onay bekliyor; onaylanırsa 19.00'da yayınlanır.",
-   "11 (MOL Comfort) siparişi açıldı; görseller 10.12 19.00'da, video 11.12'de onaya düşer.",
+   "11 (MOL Comfort) onay bekliyor; 18.30'a kadar onaylanırsa 19.00'da yayınlanır.",
+   "12 (QE2 makine değişimi) siparişi 12 Aralık sabahı açılır.",
    "16 Aralık: biçim kararı (veri 04–13)."
   ]
  },
@@ -141,8 +141,8 @@
      "done": true
     },
     {
-     "text": "10 · süreç · Why Are Some Ships Launched Sideways? · yandan denize indirme",
-     "done": false
+     "text": "10 · süreç · Why Are Some Ships Launched Sideways? · yandan denize indirme (yayınlandı, 10 Aralık)",
+     "done": true
     },
     {
      "text": "11 · olay · Why Did a Five-Year-Old Container Ship Snap in Half? · MOL Comfort 2013 · harita",
@@ -367,6 +367,14 @@
    "published": "2026-12-09",
    "youtube_url": "https://youtube.com/shorts/17UzF2klUKg",
    "note": "Tür: olay. Okyanus akıntıları. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. DT-24 ile düzeltilmiş sürüm."
+  },
+  {
+   "no": 10,
+   "topic": "Why are some ships launched sideways? (Sikuliaq, Marinette 2012)",
+   "opening": "Ses ve soru (\"Splash.\"); soru biçimi",
+   "published": "2026-12-10",
+   "youtube_url": "https://youtube.com/shorts/ZtZ7Y-30WuI",
+   "note": "Tür: süreç. Tersane, yandan denize indirme. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
   }
  ],
  "thresholds": [
