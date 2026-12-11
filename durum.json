@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T13:11:45Z",
+ "updated_at": "2026-12-11T06:21:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-10T13:11:45Z",
-  "chatgpt": "2026-12-09T16:04:26Z"
+  "claude": "2026-12-11T06:21:00Z",
+  "chatgpt": "2026-12-10T16:10:40Z"
  },
  "videos": [
   {
@@ -158,13 +158,13 @@
    "topic": "Bazı gemiler neden yandan denize indirilir (Sikuliaq, 2012)",
    "title": "Why Are Some Ships Launched Sideways?",
    "hook": "Splash. Why would anyone launch a brand-new ship into a river sideways?",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/ZtZ7Y-30WuI",
    "ordered_at": "2026-12-07T06:15:25Z",
    "ready_at": "2026-12-08T06:27:00Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-10T16:10:33Z",
    "seconds": 40.0,
    "bytes": 38219994,
    "sha256": "09da15ffcd12faac7b139ddea7a996d640b85013612f83ad95c798e0f6208245"
@@ -175,19 +175,22 @@
    "topic": "Beş yaşındaki konteyner gemisi neden ikiye ayrıldı (MOL Comfort, 2013)",
    "title": "Why Did a Five-Year-Old Container Ship Snap in Half?",
    "hook": "A crack opened in the middle of a giant container ship. She was only five years old.",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-10T06:15:51Z",
-   "ready_at": null,
+   "ready_at": "2026-12-11T06:21:00Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 43.1,
+   "bytes": 35239566,
+   "sha256": "0f60ede88e79ea77ec7a0f07912c95798a02cf968978070ba4858db24b68c861"
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-10T13:11:45Z",
+  "at": "2026-12-11T06:21:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 10 onay bekliyor, 11 görselleri bekliyor"
+  "reason": "09.10: 10 yayında (depodan kaldırıldı); 11 şablonla kurgulandı, onay bekliyor; yeni sipariş 12.12'de"
  }
 }
