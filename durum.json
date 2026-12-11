@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T06:21:00Z",
+ "updated_at": "2026-12-11T13:15:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-11T06:21:00Z",
+  "claude": "2026-12-11T13:15:00Z",
   "chatgpt": "2026-12-10T16:10:40Z"
  },
  "videos": [
@@ -189,8 +189,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-11T06:21:00Z",
+  "at": "2026-12-11T13:15:00Z",
   "status": "completed",
-  "reason": "09.10: 10 yayında (depodan kaldırıldı); 11 şablonla kurgulandı, onay bekliyor; yeni sipariş 12.12'de"
+  "reason": "16.10: köprüde yeni iş yok; 11 onay bekliyor; yeni sipariş 12.12'de"
  }
 }
