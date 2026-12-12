@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-11T06:30:00Z",
+ "updated_at": "2026-12-12T06:25:00Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. On Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9 ve 10 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
    "11 (MOL Comfort) onay bekliyor; 18.30'a kadar onaylanırsa 19.00'da yayınlanır.",
-   "12 (QE2 makine değişimi) siparişi 12 Aralık sabahı açılır.",
+   "12 (QE2 makine değişimi) siparişi açıldı; görseller bu akşam, video 13 Aralık sabahı onaya düşer.",
    "16 Aralık: biçim kararı (veri 04–13)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-11",
-   "what": "11 (MOL Comfort) onaya düşer; onaylanan 19.00'da yayınlanır",
+   "date": "2026-12-13",
+   "what": "12 (QE2 makine değişimi) onaya düşer; onaylanan 19.00'da yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {
@@ -366,7 +366,10 @@
    "opening": "Tek bir görüntü ve merak; soru biçimi",
    "published": "2026-12-09",
    "youtube_url": "https://youtube.com/shorts/17UzF2klUKg",
-   "note": "Tür: olay. Okyanus akıntıları. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. DT-24 ile düzeltilmiş sürüm."
+   "note": "Tür: olay. Okyanus akıntıları. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. DT-24 ile düzeltilmiş sürüm. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (yaklaşık 61 saatte). Etkileşimli görüntüleme (48 saat): 0",
+   "views_48h": 0,
+   "likes": 0,
+   "subscribers": 0
   },
   {
    "no": 10,

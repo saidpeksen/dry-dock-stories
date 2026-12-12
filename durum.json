@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-11T13:15:00Z",
+ "updated_at": "2026-12-12T06:25:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-11T13:15:00Z",
-  "chatgpt": "2026-12-10T16:10:40Z"
+  "claude": "2026-12-12T06:25:00Z",
+  "chatgpt": "2026-12-12T05:02:12Z"
  },
  "videos": [
   {
@@ -185,6 +185,20 @@
    "seconds": 43.1,
    "bytes": 35239566,
    "sha256": "0f60ede88e79ea77ec7a0f07912c95798a02cf968978070ba4858db24b68c861"
+  },
+  {
+   "no": 12,
+   "slug": "12-qe2-engines",
+   "topic": "Yolcu gemisinin makineleri nasıl değiştirilir (Queen Elizabeth 2, 1986)",
+   "title": "How Do You Replace an Ocean Liner's Engines?",
+   "hook": "Her engines sat deep inside the hull. So how do you take them out of a giant liner?",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-12T06:19:35Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [],
