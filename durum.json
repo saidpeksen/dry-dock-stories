@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-12T13:20:00Z",
+ "updated_at": "2026-12-13T06:19:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-12T13:20:00Z",
-  "chatgpt": "2026-12-12T05:02:12Z"
+  "claude": "2026-12-13T06:19:00Z",
+  "chatgpt": "2026-12-12T16:06:10Z"
  },
  "videos": [
   {
@@ -192,19 +192,22 @@
    "topic": "Yolcu gemisinin makineleri nasıl değiştirilir (Queen Elizabeth 2, 1986)",
    "title": "How Do You Replace an Ocean Liner's Engines?",
    "hook": "Her engines sat deep inside the hull. So how do you take them out of a giant liner?",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-12T06:19:35Z",
-   "ready_at": null,
+   "ready_at": "2026-12-13T06:19:00Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 42.8,
+   "bytes": 38317180,
+   "sha256": "c05a7379c5418c10ede07ff84c9eb8d9a118a522cbda0616a0caadc44f4e0e55"
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-12T13:20:00Z",
+  "at": "2026-12-13T06:19:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 11 onay bekliyor; 12 görselleri bekleniyor"
+  "reason": "09.10: 12 şablonla kurgulandı (ilk kare başlığı), onaya sunuldu; 11 onay bekliyor; yeni sipariş yok (2 açık video)"
  }
 }
