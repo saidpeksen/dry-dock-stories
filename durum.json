@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-13T13:12:36Z",
+ "updated_at": "2026-12-14T06:22:58Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-13T13:12:36Z",
-  "chatgpt": "2026-12-12T16:06:10Z"
+  "claude": "2026-12-14T06:22:58Z",
+  "chatgpt": "2026-12-13T15:57:59Z"
  },
  "videos": [
   {
@@ -179,12 +179,12 @@
    "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-10T06:15:51Z",
-   "ready_at": "2026-12-11T06:21:00Z",
+   "ready_at": "2026-12-14T06:22:58Z",
    "approved_at": null,
    "published_at": null,
-   "seconds": 43.1,
-   "bytes": 35239566,
-   "sha256": "0f60ede88e79ea77ec7a0f07912c95798a02cf968978070ba4858db24b68c861"
+   "seconds": 42.3,
+   "bytes": 34779422,
+   "sha256": "670a2750cf1bf00384f2428837a9cc8d71a85d7efb6647b1086b88c350e43efc"
   },
   {
    "no": 12,
@@ -196,18 +196,18 @@
    "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-12T06:19:35Z",
-   "ready_at": "2026-12-13T06:19:00Z",
+   "ready_at": "2026-12-14T06:22:58Z",
    "approved_at": null,
    "published_at": null,
-   "seconds": 42.8,
-   "bytes": 38317180,
-   "sha256": "c05a7379c5418c10ede07ff84c9eb8d9a118a522cbda0616a0caadc44f4e0e55"
+   "seconds": 40.8,
+   "bytes": 36764464,
+   "sha256": "65630b02ad6661e5fa7ab12b87f46c12792163403f0c384531ebb96a2e84f1d4"
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-13T13:12:36Z",
+  "at": "2026-12-14T06:22:58Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 11 ve 12 onay bekliyor; 10 istatistiği henüz gelmedi"
+  "reason": "09.10: DT-27 ile 11 ve 12 düzeltildi, yeniden onaya sunuldu; 10 rakamları işlendi; yeni sipariş yok (2 açık video)"
  }
 }
