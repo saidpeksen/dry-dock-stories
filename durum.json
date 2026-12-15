@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-14T13:12:58Z",
+ "updated_at": "2026-12-15T06:14:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-14T13:12:58Z",
-  "chatgpt": "2026-12-13T15:57:59Z"
+  "claude": "2026-12-15T06:14:00Z",
+  "chatgpt": "2026-12-14T16:10:18Z"
  },
  "videos": [
   {
@@ -175,13 +175,13 @@
    "topic": "Beş yaşındaki konteyner gemisi neden ikiye ayrıldı (MOL Comfort, 2013)",
    "title": "Why Did a Five-Year-Old Container Ship Snap in Half?",
    "hook": "A crack opened in the middle of a giant container ship. She was only five years old.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://www.youtube.com/shorts/bJKTUtJVCuk",
    "ordered_at": "2026-12-10T06:15:51Z",
    "ready_at": "2026-12-14T06:22:58Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-14T16:10:06Z",
    "seconds": 42.3,
    "bytes": 34779422,
    "sha256": "670a2750cf1bf00384f2428837a9cc8d71a85d7efb6647b1086b88c350e43efc"
@@ -192,22 +192,44 @@
    "topic": "Yolcu gemisinin makineleri nasıl değiştirilir (Queen Elizabeth 2, 1986)",
    "title": "How Do You Replace an Ocean Liner's Engines?",
    "hook": "Her engines sat deep inside the hull. So how do you take them out of a giant liner?",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://www.youtube.com/shorts/t-k3z8MU1ck",
    "ordered_at": "2026-12-12T06:19:35Z",
    "ready_at": "2026-12-14T06:22:58Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-14T16:06:36Z",
    "seconds": 40.8,
    "bytes": 36764464,
    "sha256": "65630b02ad6661e5fa7ab12b87f46c12792163403f0c384531ebb96a2e84f1d4"
+  },
+  {
+   "no": 13,
+   "slug": "13-normandie",
+   "topic": "Lüks yolcu gemisi kendi rıhtımında neden devrildi (Normandie, 1942)",
+   "title": "Why Did a Luxury Liner Capsize at Her Own Pier?",
+   "hook": "The fire was under control, and the ship was still at her pier. But she kept leaning over.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-15T06:13:58Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
- "tasks": [],
+ "tasks": [
+  {
+   "id": "bicim-karari",
+   "title": "19.00 · Biçim kararını ver: süreç mi, olay mı (YouTube sayfası > Plan > Video tablosu)",
+   "due": "2026-12-16",
+   "window": "19.00",
+   "done": false
+  }
+ ],
  "last_run": {
-  "at": "2026-12-14T13:12:58Z",
+  "at": "2026-12-15T06:14:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 11 ve 12 onay bekliyor; yeni sipariş yok (2 açık video)"
+  "reason": "09.10: 11 ve 12 yayını işlendi; 13 (Normandie) siparişi açıldı"
  }
 }
