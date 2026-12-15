@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-15T06:14:00Z",
+ "updated_at": "2026-12-15T13:11:55Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-15T06:14:00Z",
+  "claude": "2026-12-15T13:11:55Z",
   "chatgpt": "2026-12-14T16:10:18Z"
  },
  "videos": [
@@ -228,8 +228,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-15T06:14:00Z",
+  "at": "2026-12-15T13:11:55Z",
   "status": "completed",
-  "reason": "09.10: 11 ve 12 yayını işlendi; 13 (Normandie) siparişi açıldı"
+  "reason": "16.10: köprüde yeni iş yok; 13 (Normandie) görselleri 19.00 turunda bekleniyor; yeni sipariş yok (44 saat dolmadı)"
  }
 }
