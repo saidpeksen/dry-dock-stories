@@ -93,3 +93,9 @@ ses düzeyi ve altyazı denetlendi. Sonuç `SABLON.md`'nin sonunda.
   PIER iki satır; sekiz kelimelik metin üç satır. Hiçbiri taşmadı.
 - Yedek hat: aynı spec ile `make_short.py` hatasız bitti (1 dk 20 sn); başlık ve etiket çizilmedi, `rapor.json`'da
   uyarı var. Videosu eski kodun alansız çıktısıyla bayt bayt aynı.
+
+## Kanal sesi (16 Aralık 2026'dan itibaren)
+
+Ses ve hız `araclar/ses.json` dosyasından gelir (`af_heart`, 1.05). spec.json'da eski ses (`am_michael`) yazsa da
+araç kanal sesini kullanır ve çıktıda `ses: …` satırıyla bildirir. Eski sesi bilerek kullanmak için spec'e
+`"voice_lock": true` yaz. Şablon ve yedek hat (make_short.py) aynı ayarı kullanır.

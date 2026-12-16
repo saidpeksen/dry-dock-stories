@@ -123,7 +123,7 @@ def main(spec_path, out_dir):
     shutil.rmtree(pub, ignore_errors=True)
     shutil.copytree(os.path.join(BURASI, "public"), pub)
     k = Kokoro(ms.MODEL, ms.VOICES)
-    voice = spec.get("voice", "am_michael")
+    voice, hiz = ms.kanal_sesi(spec)
     baslik, baslik_y, etiket, uyari = ms.ust_yazilar(spec)
 
     # ses ve kelime zamanları (make_short.py ile aynı aralıklar)
@@ -135,7 +135,7 @@ def main(spec_path, out_dir):
         if len(konus) != len(goster):
             sys.exit("say ve text alanlarının cümle sayısı farklı")
         for s, g in zip(konus, goster):
-            a, _ = k.create(s, voice=voice, speed=float(spec.get("speed", 1.0)), lang="en-us")
+            a, _ = k.create(s, voice=voice, speed=hiz, lang="en-us")
             a = ms.trim(a).astype(np.float32); d = len(a) / ms.SR
             kelimeler += kelime_zamanlari(g, t, d, k, a, ms.SR)
             audio.append(a); t += d

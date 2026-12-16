@@ -49,6 +49,21 @@ def ust_yazilar(spec):
         e = None
     return h or None, (y if h else None), e, uyari
 
+def kanal_sesi(spec):
+    """Kanal sesi ve hızı (araclar/ses.json). spec'te ses yoksa ya da eski kanal sesi yazıyorsa kanal sesi kullanılır;
+    başka bir ses ya da "voice_lock": true ise spec geçerlidir. Döner: (ses, hız)."""
+    v, h = spec.get("voice"), spec.get("speed")
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ses.json"), encoding="utf-8") as f:
+            c = json.load(f)
+    except FileNotFoundError:
+        c = None
+    if c and not spec.get("voice_lock") and (not v or v in c.get("eski", [])):
+        v, h = c["voice"], (c.get("speed", 1.0) if h is None else h)
+    v, h = v or "am_michael", float(1.0 if h is None else h)
+    print(f"ses: {v}, hız {h}", flush=True)
+    return v, h
+
 def trim(x, thr=0.01):
     idx = np.where(np.abs(x) > thr)[0]
     return x[idx[0]:idx[-1] + 1] if len(idx) else x
@@ -125,12 +140,12 @@ def main(spec_path, out_dir):
     spec = json.load(open(spec_path)); os.makedirs(out_dir, exist_ok=True)
     base = os.path.dirname(os.path.abspath(spec_path))
     k = Kokoro(MODEL, VOICES)
-    voice = spec.get("voice", "am_michael")
+    voice, hiz = kanal_sesi(spec)
     audio, t, events, block_starts = [np.zeros(int(LEAD * SR), dtype=np.float32)], LEAD, [], []
     for b in spec["blocks"]:
         block_starts.append(t)
         for s in sentences(b["text"]):
-            a, _ = k.create(s, voice=voice, speed=float(spec.get("speed", 1.0)), lang="en-us")
+            a, _ = k.create(s, voice=voice, speed=hiz, lang="en-us")
             a = trim(a).astype(np.float32); d = len(a) / SR
             groups = chunks(s); total = sum(len(" ".join(g)) for g in groups); c = t
             for g in groups:

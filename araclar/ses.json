@@ -1,0 +1,6 @@
+{
+ "voice": "af_heart",
+ "speed": 1.05,
+ "eski": ["am_michael"],
+ "not": "Kanal sesi (Said'in karari, 16 Aralik 2026; 13. videodan itibaren). spec.json'daki eski ses adi bu sesle degistirilir; eski sesi bilerek kullanmak icin spec'e \"voice_lock\": true yaz."
+}
