@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-16T04:24:43Z",
+ "updated_at": "2026-12-16T06:17:52Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. On iki Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10 ve 14 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "13 (Normandie) siparişi açıldı; görseller 15 Aralık 19.00'da, video 16 Aralık sabahı onaya düşer.",
+   "13 (Normandie) onay bekliyor; 18.30'a kadar onaylanırsa 16 Aralık 19.00'da yayınlanır.",
    "11 ve 12'nin 48 saat rakamları: en erken 16 Aralık 19.10 civarı.",
    "18 Aralık 19.00: biçim kararı (Said 16 Aralık'ta erteledi). 11 ve 12'nin 48 saat rakamları o güne yetişir; 13'ünki yetişmeyebilir."
   ]
@@ -426,7 +426,7 @@
   "Shorts izlenme süresi saat eşiğine sayılmaz; 1 Şubat 2027'den sonra Shorts reklam payı da 90 günde 10 milyon izlenme ister. Gelir için uzun videolar şart.",
   "Özgünlük kapısı: YouTube şablon gibi görünen, az yorumlu, seri üretim izlenimi veren içeriği para kazanma dışında tutuyor. Karşılığı: uzman yorumu ve videolar arası yapı farkı.",
   "Anlatım kararı (Said, 26 Kasım): uzun videolarda yapay ses; her video için Said 3–5 cümlelik 'tersaneden bakınca' notu verir.",
-  "Tek değişken kuralı: 13'e kadar yalnız soru türü değişir; şablon değişikliği (ilk kare başlığı) bütün videolara aynı anda gelir ve Video tablosuna not edilir.",
+  "Tek değişken kuralı: 13'e kadar yalnız soru türü değişir; şablon değişikliği (ilk kare başlığı) bütün videolara aynı anda gelir ve Video tablosuna not edilir. 13'ten itibaren yeni kanal sesi.",
   "İlk kare başlığı ve 'AI reconstruction' etiketi 06'dan itibaren bütün videolarda (Said onayladı, 26 Kasım); 04–05 başlıksız. Video tablosunda 'Başlık: evet'. 1. görselin üst üçte biri sade tutulur.",
   "Deneme sırası: aynı anda en çok bir deneme. 18 Aralık sonrası 2 video: 'kaçını biliyorsun' biçimi (ör. 'Only sailors know these 5 ship horn signals').",
   "Kitap–film biçimi (telif süresi dolmuş deniz romanları): konu dışı olduğu için bekliyor; kanal kararından önce ele alınmaz.",

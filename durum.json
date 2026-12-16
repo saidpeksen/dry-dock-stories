@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-16T04:24:43Z",
+ "updated_at": "2026-12-16T06:17:52Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-15T13:11:55Z",
-  "chatgpt": "2026-12-14T16:10:18Z"
+  "claude": "2026-12-16T06:17:52Z",
+  "chatgpt": "2026-12-15T16:01:56Z"
  },
  "videos": [
   {
@@ -209,13 +209,16 @@
    "topic": "Lüks yolcu gemisi kendi rıhtımında neden devrildi (Normandie, 1942)",
    "title": "Why Did a Luxury Liner Capsize at Her Own Pier?",
    "hook": "The fire was under control, and the ship was still at her pier. But she kept leaning over.",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-15T06:13:58Z",
-   "ready_at": null,
+   "ready_at": "2026-12-16T06:17:52Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 35.8,
+   "bytes": 31260263,
+   "sha256": "34831eda72b10be64940c5a17f8158d89a41900329dcae48d283f4f6f69c01c1"
   }
  ],
  "tasks": [
@@ -228,8 +231,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-15T13:11:55Z",
+  "at": "2026-12-16T06:17:52Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 13 (Normandie) görselleri 19.00 turunda bekleniyor; yeni sipariş yok (44 saat dolmadı)"
+  "reason": "09.10: 13 (Normandie) videosu hazır, onay bekliyor; DT-29 özeti Masa'da; yeni sipariş yok (44 saat dolmadı)"
  }
 }
