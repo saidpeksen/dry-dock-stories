@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-16T06:17:52Z",
+ "updated_at": "2026-12-16T13:11:43Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-16T06:17:52Z",
+  "claude": "2026-12-16T13:11:43Z",
   "chatgpt": "2026-12-15T16:01:56Z"
  },
  "videos": [
@@ -231,8 +231,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-16T06:17:52Z",
+  "at": "2026-12-16T13:11:43Z",
   "status": "completed",
-  "reason": "09.10: 13 (Normandie) videosu hazır, onay bekliyor; DT-29 özeti Masa'da; yeni sipariş yok (44 saat dolmadı)"
+  "reason": "16.10: köprüde yeni iş yok; 13 (Normandie) onay bekliyor; yeni sipariş yok (44 saat dolmadı); 14 için gerçek çekimler henüz köprüde değil"
  }
 }
