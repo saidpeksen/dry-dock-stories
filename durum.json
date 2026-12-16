@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-15T13:11:55Z",
+ "updated_at": "2026-12-16T04:24:43Z",
  "channel": "Dry Dock Stories",
  "runs": {
   "claude": "2026-12-15T13:11:55Z",
@@ -222,7 +222,7 @@
   {
    "id": "bicim-karari",
    "title": "19.00 · Biçim kararını ver: süreç mi, olay mı (YouTube sayfası > Plan > Video tablosu)",
-   "due": "2026-12-16",
+   "due": "2026-12-18",
    "window": "19.00",
    "done": false
   }
