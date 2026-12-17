@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-17T06:15:22Z",
+ "updated_at": "2026-12-17T13:12:13Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-17T06:15:22Z",
+  "claude": "2026-12-17T13:12:13Z",
   "chatgpt": "2026-12-17T05:00:36Z"
  },
  "videos": [
@@ -245,8 +245,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-17T06:15:22Z",
+  "at": "2026-12-17T13:12:13Z",
   "status": "completed",
-  "reason": "09.10: 11 ve 12 rakamları işlendi; 15 (Great Eastern) siparişi açıldı; 13 yayın bekliyor, onay saati bilinmiyor; 14 gerçek çekim bekliyor"
+  "reason": "16.10: köprüde yeni iş yok; 13 yayın bekliyor (19.00), onay saati bilinmiyor; 15 görselleri bekleniyor (19.00); 14 gerçek çekim bekliyor"
  }
 }
