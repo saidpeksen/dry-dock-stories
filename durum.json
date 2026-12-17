@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-16T13:11:43Z",
+ "updated_at": "2026-12-17T06:15:22Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-16T13:11:43Z",
-  "chatgpt": "2026-12-15T16:01:56Z"
+  "claude": "2026-12-17T06:15:22Z",
+  "chatgpt": "2026-12-17T05:00:36Z"
  },
  "videos": [
   {
@@ -219,6 +219,20 @@
    "seconds": 35.8,
    "bytes": 31260263,
    "sha256": "34831eda72b10be64940c5a17f8158d89a41900329dcae48d283f4f6f69c01c1"
+  },
+  {
+   "no": 15,
+   "slug": "15-great-eastern",
+   "topic": "Dünyanın en büyük gemisi denize indirilirken neden takıldı (1857)",
+   "title": "Why Did the World's Biggest Ship Get Stuck at Launch?",
+   "hook": "Twelve thousand tons of ship began to slide toward the water. A few feet later, she stopped.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-17T06:15:04Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [
@@ -231,8 +245,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-16T13:11:43Z",
+  "at": "2026-12-17T06:15:22Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 13 (Normandie) onay bekliyor; yeni sipariş yok (44 saat dolmadı); 14 için gerçek çekimler henüz köprüde değil"
+  "reason": "09.10: 11 ve 12 rakamları işlendi; 15 (Great Eastern) siparişi açıldı; 13 yayın bekliyor, onay saati bilinmiyor; 14 gerçek çekim bekliyor"
  }
 }
