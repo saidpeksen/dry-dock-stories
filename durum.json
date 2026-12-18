@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-17T13:12:13Z",
+ "updated_at": "2026-12-18T06:20:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-17T13:12:13Z",
-  "chatgpt": "2026-12-17T05:00:36Z"
+  "claude": "2026-12-18T06:20:00Z",
+  "chatgpt": "2026-12-17T16:05:34Z"
  },
  "videos": [
   {
@@ -209,13 +209,13 @@
    "topic": "Lüks yolcu gemisi kendi rıhtımında neden devrildi (Normandie, 1942)",
    "title": "Why Did a Luxury Liner Capsize at Her Own Pier?",
    "hook": "The fire was under control, and the ship was still at her pier. But she kept leaning over.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/v74GIckXnVw",
    "ordered_at": "2026-12-15T06:13:58Z",
    "ready_at": "2026-12-16T06:17:52Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-17T16:00:51Z",
    "seconds": 35.8,
    "bytes": 31260263,
    "sha256": "34831eda72b10be64940c5a17f8158d89a41900329dcae48d283f4f6f69c01c1"
@@ -226,13 +226,16 @@
    "topic": "Dünyanın en büyük gemisi denize indirilirken neden takıldı (1857)",
    "title": "Why Did the World's Biggest Ship Get Stuck at Launch?",
    "hook": "Twelve thousand tons of ship began to slide toward the water. A few feet later, she stopped.",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-17T06:15:04Z",
-   "ready_at": null,
+   "ready_at": "2026-12-18T06:17:25Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 38.9,
+   "bytes": 42411787,
+   "sha256": "1c44a209039a62c6d5a0fc62c1a20573c0646ba31158ae084fa9bc0f0326d7a0"
   }
  ],
  "tasks": [
@@ -245,8 +248,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-17T13:12:13Z",
+  "at": "2026-12-18T06:20:00Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 13 yayın bekliyor (19.00), onay saati bilinmiyor; 15 görselleri bekleniyor (19.00); 14 gerçek çekim bekliyor"
+  "reason": "09.10: 15 (Great Eastern) şablonla kurgulandı, onaya sunuldu; 13 yayında (17 Aralık), önizleme kaldırıldı; yeni sipariş yok (son sipariş 44 saatten yeni)"
  }
 }
