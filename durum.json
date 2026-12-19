@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-19T06:14:04Z",
+ "updated_at": "2026-12-19T13:14:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-19T06:14:04Z",
+  "claude": "2026-12-19T13:14:00Z",
   "chatgpt": "2026-12-17T16:05:34Z"
  },
  "videos": [
@@ -262,8 +262,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-19T06:14:04Z",
+  "at": "2026-12-19T13:14:00Z",
   "status": "completed",
-  "reason": "09.10: 16 (balast suyu, süreç) siparişi açıldı; 15 onay/bekletme durumunda, köprüde yeni ChatGPT dosyası yok; DT-32 işlendi; biçim kararı kayıtta yok."
+  "reason": "16.10: köprüde yeni iş yok; 15 onay/bekletme kararında, 16 görselleri 19.00 bekleniyor; açık DT/P yok."
  }
 }
