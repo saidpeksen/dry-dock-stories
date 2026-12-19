@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-18T13:11:48Z",
+ "updated_at": "2026-12-19T06:14:04Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-18T13:11:48Z",
+  "claude": "2026-12-19T06:14:04Z",
   "chatgpt": "2026-12-17T16:05:34Z"
  },
  "videos": [
@@ -236,6 +236,20 @@
    "seconds": 38.9,
    "bytes": 42411787,
    "sha256": "1c44a209039a62c6d5a0fc62c1a20573c0646ba31158ae084fa9bc0f0326d7a0"
+  },
+  {
+   "no": 16,
+   "slug": "16-ballast-water",
+   "topic": "Boş gemiler neden deniz suyu taşır (balast suyu)",
+   "title": "Why Do Empty Ships Carry Seawater?",
+   "hook": "Seawater is pouring into a giant cargo ship. And her own crew are pumping it in.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-19T06:13:41Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [
@@ -248,8 +262,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-18T06:20:00Z",
+  "at": "2026-12-19T06:14:04Z",
   "status": "completed",
-  "reason": "09.10: 15 (Great Eastern) şablonla kurgulandı, onaya sunuldu; 13 yayında (17 Aralık), önizleme kaldırıldı; yeni sipariş yok (son sipariş 44 saatten yeni)"
+  "reason": "09.10: 16 (balast suyu, süreç) siparişi açıldı; 15 onay/bekletme durumunda, köprüde yeni ChatGPT dosyası yok; DT-32 işlendi (biçim kararı kayıtta yok: bilinmiyor)"
  }
 }

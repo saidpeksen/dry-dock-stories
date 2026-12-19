@@ -1,27 +1,22 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-18T06:20:00Z",
+ "updated_at": "2026-12-19T06:14:04Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. On üç Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14 ve 17 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "15 (Great Eastern) onay bekliyor: 18 Aralık 19.00'a kadar onaylanırsa aynı akşam yayınlanır. 14 gerçek çekimleri bekliyor.",
-   "13 (Normandie) 17 Aralık'ta yayınlandı; 48 saat rakamları 19–20 Aralık'ta gelir.",
-   "18 Aralık 19.00: biçim kararı. 04–12 rakamları Video tablosunda; 13'ünki yetişmez."
+   "16 (balast suyu) siparişi açıldı; görseller 19 Aralık 19.00'da, video 20 Aralık'ta onaya düşer. 15 (Great Eastern) onay ya da bekletme kararında.",
+   "13 (Normandie) 48 saat rakamları 19 Aralık 19.01'den sonra gelir; 20 Aralık'ta işlenir.",
+   "18 Aralık biçim kararının sonucu kayıtta yok (bilinmiyor). Kanal kararı 25. videoda (yaklaşık 5 Ocak)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-18",
-   "what": "15 (Great Eastern) videosu onaya düşer",
+   "date": "2026-12-20",
+   "what": "16 (balast suyu) videosu onaya düşer",
    "you": "Videoyu izleyip onaylamak"
-  },
-  {
-   "date": "2026-12-18",
-   "what": "Biçim kararı: 04–13 rakamlarıyla en iyi soru türü seçilir; ilk iki uzun videonun konusu kesinleşir",
-   "you": "Senin işlerin listesinde"
   },
   {
    "date": "2027-01-05",
@@ -165,7 +160,11 @@
      "done": false
     },
     {
-     "text": "Yedek süreç: How Does a Small Anchor Hold a Giant Ship? · Why Do Empty Ships Carry Seawater? · Why Are Ships Built in Giant Blocks?",
+     "text": "16 · süreç · Why Do Empty Ships Carry Seawater? · balast suyu (yedek süreç listesinden; 14 gerçek çekim beklediği için)",
+     "done": false
+    },
+    {
+     "text": "Yedek süreç: How Does a Small Anchor Hold a Giant Ship? · Why Are Ships Built in Giant Blocks?",
      "done": false
     },
     {
@@ -436,7 +435,7 @@
   }
  ],
  "open": [
-  "18 Aralık biçim kararı (Said 16 Aralık'tan erteledi): veri 04–13. Süreç ve olay soruları ayrı kıyaslanır; kazanan tür ilk uzun videoların kalıbı olur. Bu tarihte 'dur' kararı verilmez.",
+  "18 Aralık biçim kararı: Said'in kararı köprü ve depo kayıtlarında bulunamadı (19 Aralık 09.10 araması); sonuç bilinmiyor. Veri 04–13; kazanan tür ilk uzun videoların kalıbı olur.",
   "Medyanlar 04–12: olay 6 görüntüleme, izlemeyi seçen %56; süreç 72 ve %39. 04 ve 07 zamanında, ötekiler geç okundu (60–72. saat). Erken: grup başına 4–5 video.",
   "Güçlü işaret: 04–13 medyanı 48 saatte en az 50 görüntüleme, ortalama izlenme en az %45, izlemeyi seçenler en az %55. Eşikler küçük örnekten; 04–08 gelince gözden geçirilir.",
   "Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027): devam, biçim değişimi ya da dur. Sabır kuralı: 20–30 video görülmeden konu ya da kanal hakkında kesin karar yok.",
