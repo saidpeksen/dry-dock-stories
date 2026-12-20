@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-19T06:14:04Z",
+ "updated_at": "2026-12-20T06:20:00Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. On üç Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14 ve 17 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "16 (balast suyu) siparişi açıldı; görseller 19 Aralık 19.00'da, video 20 Aralık'ta onaya düşer. 15 (Great Eastern) onay ya da bekletme kararında.",
-   "13 (Normandie) 48 saat rakamları 19 Aralık 19.01'den sonra gelir; 20 Aralık'ta işlenir.",
-   "18 Aralık biçim kararının sonucu kayıtta yok (bilinmiyor). Kanal kararı 25. videoda (yaklaşık 5 Ocak)."
+   "16 (balast suyu) onayda: bugün 19.00'a kadar onaylanırsa aynı akşam yayınlanır. 15 (Great Eastern) bekletmede.",
+   "Sıradaki sipariş (17) 16 yayınlanınca ya da 15 kararından sonra açılır; 14 gerçek çekim bekliyor.",
+   "Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
   ]
  },
  "calendar": [
@@ -414,7 +414,11 @@
    "opening": "Çelişki (yangın söndü, gemi yatıyor); soru biçimi",
    "published": "2026-12-17",
    "youtube_url": "https://youtube.com/shorts/v74GIckXnVw",
-   "note": "Tür: olay. Kaza nedeni, gemi dengesi. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
+   "note": "Tür: olay. Kaza nedeni, gemi dengesi. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (48 saatte); ortalama yüzde bilinmiyor. Etkileşimli görüntüleme (48 saat): 3",
+   "views_48h": 3,
+   "viewed_pct": 100.0,
+   "likes": 0,
+   "subscribers": 0
   }
  ],
  "thresholds": [
@@ -435,7 +439,7 @@
   }
  ],
  "open": [
-  "18 Aralık biçim kararı: Said'in kararı köprü ve depo kayıtlarında bulunamadı (19 Aralık 09.10 araması); sonuç bilinmiyor. Veri 04–13; kazanan tür ilk uzun videoların kalıbı olur.",
+  "18 Aralık biçim kararı: Durum Merkezi'nde 19 Aralık 13.46 kaydı 'Dönüşümlü devam' diyor (süreç ve olay dönüşümlü); depoda Said'in kendi kaydı yok. Veri 04–13.",
   "Medyanlar 04–12: olay 6 görüntüleme, izlemeyi seçen %56; süreç 72 ve %39. 04 ve 07 zamanında, ötekiler geç okundu (60–72. saat). Erken: grup başına 4–5 video.",
   "Güçlü işaret: 04–13 medyanı 48 saatte en az 50 görüntüleme, ortalama izlenme en az %45, izlemeyi seçenler en az %55. Eşikler küçük örnekten; 04–08 gelince gözden geçirilir.",
   "Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027): devam, biçim değişimi ya da dur. Sabır kuralı: 20–30 video görülmeden konu ya da kanal hakkında kesin karar yok.",
