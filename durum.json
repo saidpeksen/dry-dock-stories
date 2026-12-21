@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-20T13:12:00Z",
+ "updated_at": "2026-12-21T06:20:00Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-20T13:12:00Z",
-  "chatgpt": "2026-12-19T16:05:15Z"
+  "claude": "2026-12-21T06:20:00Z",
+  "chatgpt": "2026-12-20T16:06:20Z"
  },
  "videos": [
   {
@@ -243,16 +243,30 @@
    "topic": "Boş gemiler neden deniz suyu taşır (balast suyu)",
    "title": "Why Do Empty Ships Carry Seawater?",
    "hook": "Seawater is pouring into a giant cargo ship. And her own crew are pumping it in.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/HubveJAn25s",
    "ordered_at": "2026-12-19T06:13:41Z",
    "ready_at": "2026-12-20T06:16:23Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-20T16:06:14Z",
    "seconds": 36.5,
    "bytes": 32979027,
    "sha256": "8fcecd169d2ec45a1a521d8a78486e7074e2397f0efb49d3e4bcd51ef489781e"
+  },
+  {
+   "no": 17,
+   "slug": "17-unfinished-cruise-ship",
+   "topic": "Bitmemiş dev yolcu gemisi neden hurdaya çıktı (Global Dream II, 2022)",
+   "title": "Why Would Anyone Scrap an Unfinished Giant Cruise Ship?",
+   "hook": "A giant cruise ship lay half built in her dock. Then she was offered for sale as scrap.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-21T06:14:50Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [
@@ -265,8 +279,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-20T06:20:00Z",
+  "at": "2026-12-21T06:20:00Z",
   "status": "completed",
-  "reason": "09.10: 16 (balast suyu) şablonla kurgulandı, onaya sunuldu; 13 48 saat rakamları işlendi; 15 bekletmede; yeni sipariş yok."
+  "reason": "09.10: 16 (balast suyu) yayında işlendi, önizleme depodan kaldırıldı; 17 (bitmemiş yolcu gemisi, olay) siparişi açıldı; 15 bekletmede."
  }
 }
