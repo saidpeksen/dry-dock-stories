@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-22T06:19:27Z",
+ "updated_at": "2026-12-22T13:12:28Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-22T06:19:27Z",
+  "claude": "2026-12-22T13:12:28Z",
   "chatgpt": "2026-12-21T16:01:08Z"
  },
  "videos": [
@@ -282,8 +282,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-22T06:19:27Z",
+  "at": "2026-12-22T13:12:28Z",
   "status": "completed",
-  "reason": "09.10: 17 (bitmemiş yolcu gemisi) kurgulandı, onaya sunuldu; 15 bekletmede; 16'nın 48 saat rakamları bu akşam."
+  "reason": "16.10: köprüde yeni iş yok; 17 onay bekliyor, 15 bekletmede; 16'nın 48 saat rakamları bu akşam."
  }
 }
