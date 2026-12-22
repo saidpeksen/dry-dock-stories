@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-21T13:12:27Z",
+ "updated_at": "2026-12-22T06:19:27Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-21T13:12:27Z",
-  "chatgpt": "2026-12-20T16:06:20Z"
+  "claude": "2026-12-22T06:19:27Z",
+  "chatgpt": "2026-12-21T16:01:08Z"
  },
  "videos": [
   {
@@ -260,13 +260,16 @@
    "topic": "Bitmemiş dev yolcu gemisi neden hurdaya çıktı (Global Dream II, 2022)",
    "title": "Why Would Anyone Scrap an Unfinished Giant Cruise Ship?",
    "hook": "A giant cruise ship lay half built in her dock. Then she was offered for sale as scrap.",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-21T06:14:50Z",
-   "ready_at": null,
+   "ready_at": "2026-12-22T06:19:03Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 34.2,
+   "bytes": 36433363,
+   "sha256": "280273dc71f6c82ad42974a9c1e396c68b5d121ed7bf00a8491d5fdf399ca59a"
   }
  ],
  "tasks": [
@@ -279,8 +282,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-21T13:12:27Z",
+  "at": "2026-12-22T06:19:27Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 17 görselleri bekliyor (bu akşam), 15 bekletmede, 16'nın 48 saat rakamları 22 Aralık akşamı."
+  "reason": "09.10: 17 (bitmemiş yolcu gemisi) kurgulandı, onaya sunuldu; 15 bekletmede; 16'nın 48 saat rakamları bu akşam."
  }
 }
