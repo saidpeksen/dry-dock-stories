@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-22T13:12:28Z",
+ "updated_at": "2026-12-23T06:23:45Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-22T13:12:28Z",
-  "chatgpt": "2026-12-21T16:01:08Z"
+  "claude": "2026-12-23T06:23:45Z",
+  "chatgpt": "2026-12-22T16:33:16Z"
  },
  "videos": [
   {
@@ -259,17 +259,17 @@
    "slug": "17-unfinished-cruise-ship",
    "topic": "Bitmemiş dev yolcu gemisi neden hurdaya çıktı (Global Dream II, 2022)",
    "title": "Why Would Anyone Scrap an Unfinished Giant Cruise Ship?",
-   "hook": "A giant cruise ship lay half built in her dock. Then she was offered for sale as scrap.",
+   "hook": "A giant cruise ship lay half built in her dock. Then she was marked for scrap.",
    "stage": "onay",
    "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-21T06:14:50Z",
-   "ready_at": "2026-12-22T06:19:03Z",
+   "ready_at": "2026-12-23T06:23:45Z",
    "approved_at": null,
    "published_at": null,
-   "seconds": 34.2,
-   "bytes": 36433363,
-   "sha256": "280273dc71f6c82ad42974a9c1e396c68b5d121ed7bf00a8491d5fdf399ca59a"
+   "seconds": 36.9,
+   "bytes": 38162815,
+   "sha256": "5c00fc4e2861338ab7a4ee61743f41e38d4a848a2d81630b57a035c423270edf"
   }
  ],
  "tasks": [
@@ -282,8 +282,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-22T13:12:28Z",
+  "at": "2026-12-23T06:23:45Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 17 onay bekliyor, 15 bekletmede; 16'nın 48 saat rakamları bu akşam."
+  "reason": "09.10: 17'de olgu hatası düzeltildi, yeni video yeni onay bekliyor; 16'nın 48 saat rakamları işlendi; 15 bekletmede."
  }
 }
