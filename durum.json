@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-23T13:11:44Z",
+ "updated_at": "2026-12-24T06:18:51Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-23T13:11:44Z",
-  "chatgpt": "2026-12-22T16:33:16Z"
+  "claude": "2026-12-24T06:18:51Z",
+  "chatgpt": "2026-12-23T17:03:38Z"
  },
  "videos": [
   {
@@ -260,16 +260,30 @@
    "topic": "Bitmemiş dev yolcu gemisi neden hurdaya çıktı (Global Dream II, 2022)",
    "title": "Why Would Anyone Scrap an Unfinished Giant Cruise Ship?",
    "hook": "A giant cruise ship lay half built in her dock. Then she was marked for scrap.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/tb7JJg8SIcw",
    "ordered_at": "2026-12-21T06:14:50Z",
    "ready_at": "2026-12-23T06:23:45Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-23T17:03:38Z",
    "seconds": 36.9,
    "bytes": 38162815,
    "sha256": "5c00fc4e2861338ab7a4ee61743f41e38d4a848a2d81630b57a035c423270edf"
+  },
+  {
+   "no": 18,
+   "slug": "18-small-anchor",
+   "topic": "Küçük bir çapa dev gemiyi nasıl tutar (demirleme)",
+   "title": "How Does a Small Anchor Hold a Giant Ship?",
+   "hook": "This ship weighs about ninety-seven thousand tons. How can a thirty-ton anchor hold her?",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-24T06:18:51Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [
