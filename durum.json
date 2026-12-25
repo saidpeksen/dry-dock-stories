@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T06:14:32Z",
+ "updated_at": "2026-12-25T13:17:08Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-25T06:14:32Z",
-  "chatgpt": "2026-12-24T16:04:27Z"
+  "claude": "2026-12-25T13:17:08Z",
+  "chatgpt": "2026-12-25T10:06:26Z"
  },
  "videos": [
   {
@@ -277,13 +277,16 @@
    "topic": "Küçük bir çapa dev gemiyi nasıl tutar (demirleme)",
    "title": "How Does a Small Anchor Hold a Giant Ship?",
    "hook": "This ship weighs about ninety-seven thousand tons. How can a thirty-ton anchor hold her?",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-24T06:18:51Z",
-   "ready_at": null,
+   "ready_at": "2026-12-25T13:17:08Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 33.7,
+   "bytes": 32006231,
+   "sha256": "69d281b8f055db7d2bc63af0fc416dfea3c4d0e5f681c32b6eb0ff98c3f5770e"
   }
  ],
  "tasks": [
@@ -296,8 +299,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-25T06:14:32Z",
-  "status": "partial",
-  "reason": "09.10: 18'in 3. ve 4. görselinde geometri hatası var, kurgulanmadı; yeniden üretimi istendi. 15 bekletmede, 14 gerçek çekim bekliyor."
+  "at": "2026-12-25T13:17:08Z",
+  "status": "ok",
+  "reason": "16.10: 18 (küçük çapa) kurgulandı ve onaya sunuldu. 15 bekletmede, 14 gerçek çekim bekliyor."
  }
 }
