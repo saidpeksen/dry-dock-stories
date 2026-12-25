@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T13:11:54Z",
+ "updated_at": "2026-12-25T06:14:32Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-24T13:11:54Z",
-  "chatgpt": "2026-12-23T17:03:38Z"
+  "claude": "2026-12-25T06:14:32Z",
+  "chatgpt": "2026-12-24T16:04:27Z"
  },
  "videos": [
   {
@@ -296,8 +296,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-24T13:11:54Z",
-  "status": "completed",
-  "reason": "16.10: köprüde yeni iş yok; 18'in görselleri bekleniyor (19.00), 15 bekletmede, 14 gerçek çekim bekliyor."
+  "at": "2026-12-25T06:14:32Z",
+  "status": "partial",
+  "reason": "09.10: 18'in 3. ve 4. görselinde geometri hatası var, kurgulanmadı; yeniden üretimi istendi. 15 bekletmede, 14 gerçek çekim bekliyor."
  }
 }
