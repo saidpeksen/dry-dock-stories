@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T13:17:08Z",
+ "updated_at": "2026-12-26T06:13:33Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-25T13:17:08Z",
-  "chatgpt": "2026-12-25T10:06:26Z"
+  "claude": "2026-12-26T06:13:33Z",
+  "chatgpt": "2026-12-26T05:06:44Z"
  },
  "videos": [
   {
@@ -277,30 +277,36 @@
    "topic": "Küçük bir çapa dev gemiyi nasıl tutar (demirleme)",
    "title": "How Does a Small Anchor Hold a Giant Ship?",
    "hook": "This ship weighs about ninety-seven thousand tons. How can a thirty-ton anchor hold her?",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/kzjJP7iSbpk",
    "ordered_at": "2026-12-24T06:18:51Z",
    "ready_at": "2026-12-25T13:17:08Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-25T16:06:24Z",
    "seconds": 33.7,
    "bytes": 32006231,
    "sha256": "69d281b8f055db7d2bc63af0fc416dfea3c4d0e5f681c32b6eb0ff98c3f5770e"
-  }
- ],
- "tasks": [
+  },
   {
-   "id": "bicim-karari",
-   "title": "19.00 · Biçim kararını ver: süreç mi, olay mı (YouTube sayfası > Plan > Video tablosu)",
-   "due": "2026-12-18",
-   "window": "19.00",
-   "done": false
+   "no": 19,
+   "slug": "19-yacht-bridge",
+   "topic": "Bir şehir tek bir yat için neden köprü söker (Rotterdam, 2022)",
+   "title": "Why Would a City Dismantle a Bridge for One Yacht?",
+   "hook": "A shipyard wants a historic bridge taken apart. Just to let one yacht through.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-26T06:13:31Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
+ "tasks": [],
  "last_run": {
-  "at": "2026-12-25T13:17:08Z",
+  "at": "2026-12-26T06:13:33Z",
   "status": "ok",
-  "reason": "16.10: 18 (küçük çapa) kurgulandı ve onaya sunuldu. 15 bekletmede, 14 gerçek çekim bekliyor."
+  "reason": "09.10: 18 yayını ve 17'nin 48 saat rakamları işlendi; 19 (yat ve köprü) siparişi açıldı. 15 bekletmede, 14 gerçek çekim bekliyor."
  }
 }

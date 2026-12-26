@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-25T13:17:08Z",
+ "updated_at": "2026-12-26T06:13:33Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
-  "summary": "Aşama 1. On beş Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20 ve 23 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
+  "summary": "Aşama 1. On altı Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23 ve 25 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "18 (küçük çapa, dev gemi; süreç) onay bekliyor. 25 Aralık 19.00'a kadar onaylanırsa bu akşam yayınlanır.",
-   "17'nin 48 saat rakamları 25 Aralık akşamı dolar, 26 Aralık sabahı işlenir. 15 (Great Eastern) bekletmede; 14 gerçek çekim bekliyor.",
+   "19 (yat için köprü, Rotterdam; olay): görseller 26 Aralık 19.00'da, video 27 Aralık sabahı onaya düşer.",
+   "18'in 48 saat rakamları 27 Aralık akşamı dolar, 28 Aralık sabahı işlenir. 15 (Great Eastern) bekletmede; 14 gerçek çekim bekliyor.",
    "Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-25",
-   "what": "18 (küçük çapa, dev gemi) videosu onayda; 19.00'a kadar onaylanırsa bu akşam yayınlanır",
+   "date": "2026-12-27",
+   "what": "19 (yat için köprü, Rotterdam) videosu onaya düşer; 19.00'a kadar onaylanırsa aynı akşam yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {
@@ -168,15 +168,15 @@
      "done": true
     },
     {
-     "text": "18 · süreç · How Does a Small Anchor Hold a Giant Ship? · demirleme (yedek süreç listesinden)",
+     "text": "18 · süreç · How Does a Small Anchor Hold a Giant Ship? · demirleme (yedek süreç listesinden) (yayınlandı, 25 Aralık)",
+     "done": true
+    },
+    {
+     "text": "19 · olay · Why Would a City Dismantle a Bridge for One Yacht? · Rotterdam, De Hef 2022 (yedek olay listesinden)",
      "done": false
     },
     {
      "text": "Yedek süreç: Why Are Ships Built in Giant Blocks?",
-     "done": false
-    },
-    {
-     "text": "Yedek olay: Why Did a City Almost Dismantle a Bridge for One Yacht? (Rotterdam 2022)",
      "done": false
     }
    ]
@@ -447,7 +447,20 @@
    "opening": "Tek bir an (yarım gemi hurdaya ayrılıyor); soru biçimi",
    "published": "2026-12-23",
    "youtube_url": "https://youtube.com/shorts/tb7JJg8SIcw",
-   "note": "Tür: olay. Tersane iflası. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. 23 Aralık'ta olgu düzeltmesi yapılmış sürüm."
+   "note": "Tür: olay. Tersane iflası. Şablon: evet. Başlık: evet. Harita: hayır. 23 Aralık'ta olgu düzeltmesi yapılmış sürüm. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (en az 60,05 saatte, geç okuma). Etkileşimli görüntüleme (48 saat): 24",
+   "views_48h": 64,
+   "viewed_pct": 44.4,
+   "avg_view_pct": 70,
+   "likes": 0,
+   "subscribers": 0
+  },
+  {
+   "no": 18,
+   "topic": "How does a small anchor hold a giant ship? (demirleme)",
+   "opening": "Sayı karşıtlığı (97.000 ton, 30 ton); soru biçimi",
+   "published": "2026-12-25",
+   "youtube_url": "https://youtube.com/shorts/kzjJP7iSbpk",
+   "note": "Tür: süreç. Gemi mühendisliği, demirleme. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
   }
  ],
  "thresholds": [
