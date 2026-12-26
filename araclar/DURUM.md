@@ -10,6 +10,7 @@ Kişisel bilgi, belirteç, Drive bağlantısı ya da e-posta yazılmaz. Dosya he
   "channel": "Dry Dock Stories",
   "note": "İsteğe bağlı kısa not (en çok 300 karakter)",
   "runs": {"claude": "2026-11-21T08:30:00Z", "chatgpt": null},
+  "last_run": {"at": "2026-11-21T08:30:00Z", "status": "completed", "reason": "Planlanan kontroller tamamlandı."},
   "videos": [
     {"no": 2, "slug": "02-kisa-ad", "topic": "Konu (yıl)", "title": "YouTube başlığı", "hook": "Açılış cümlesi",
      "stage": "onay", "seconds": 42.3, "video": true, "bytes": 20399520,
@@ -40,7 +41,8 @@ Kişisel bilgi, belirteç, Drive bağlantısı ya da e-posta yazılmaz. Dosya he
   başlığı değiştirilmez (sitedeki "Yaptım" işareti başlığa bağlıdır). `title` ne yapılacağını ve nereye
   dokunulacağını yazar (en çok 140 karakter). `window` yalnız `09.30` ya da `19.00`. Biten iş `done: true` ile
   işaretlenir ya da 7 gün sonra listeden çıkarılır. Onay bekleyen video için görev yazılmaz (karar kartı zaten çıkar).
-- Yazdıktan sonra: `python3 -I araclar/durum_denetle.py durum.json`
+- `last_run` (isteğe bağlı): `at` saat dilimli ISO tarih; `status` yalnız `completed` (çalışma tamamlandı), `partial` (kısmen tamamlandı) veya `failed` (başarısız); `reason` gerçek sonucu açıklayan en çok 160 karakter. `ok` ve diğer değerler geçersizdir. Tamamlanmamış bir çalışma `completed` olarak etiketlenmez.
+- Her güncellemeden sonra, depoya yazmadan önce `python3 -I araclar/durum_denetle.py durum.json` çalıştırılır. Denetim başarısızsa dosya yayımlanmaz; hata düzeltilip tekrar denetlenir.
 
 # plan.json
 
