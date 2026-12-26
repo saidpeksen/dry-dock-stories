@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-26T06:13:33Z",
+ "updated_at": "2026-12-26T13:13:14Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. On altı Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23 ve 25 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
    "19 (yat için köprü, Rotterdam; olay): görseller 26 Aralık 19.00'da, video 27 Aralık sabahı onaya düşer.",
-   "18'in 48 saat rakamları 27 Aralık akşamı dolar, 28 Aralık sabahı işlenir. 15 (Great Eastern) bekletmede; 14 gerçek çekim bekliyor.",
-   "Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
+   "14'ün gerçek çekimleri geldi (26 Aralık) ama güvertenin batışını göstermiyor; Said'in kararı bekleniyor. 15 (Great Eastern) onay aşamasında.",
+   "18'in 48 saat rakamları 28 Aralık sabahı işlenir. Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
   ]
  },
  "calendar": [
@@ -152,7 +152,7 @@
      "done": true
     },
     {
-     "text": "14 · süreç · How Does One Ship Carry Another Ship on Its Back? · yarı batar ağır yük gemisi · gerçek çekim bekliyor (Said'in kararı, 16 Aralık)",
+     "text": "14 · süreç · How Does One Ship Carry Another Ship on Its Back? · yarı batar ağır yük gemisi · gerçek çekimler 26 Aralık'ta geldi; karışık görsel kararı bekliyor",
      "done": false
     },
     {
@@ -481,6 +481,7 @@
   }
  ],
  "open": [
+  "14 çekimleri (DVIDS, kamu malı; 30 ve 70 sn): yanaşma, halat, römorkör var; güvertenin batması ve geminin güvertede durması yok. İkinci çekimin çoğunda gömülü yazı, gemi adı ve kişiler var.",
   "18 Aralık biçim kararı: Durum Merkezi'nde 19 Aralık 13.46 kaydı 'Dönüşümlü devam' diyor (süreç ve olay dönüşümlü); depoda Said'in kendi kaydı yok. Veri 04–13.",
   "Medyanlar 04–12: olay 6 görüntüleme, izlemeyi seçen %56; süreç 72 ve %39. 04 ve 07 zamanında, ötekiler geç okundu (60–72. saat). Erken: grup başına 4–5 video.",
   "Güçlü işaret: 04–13 medyanı 48 saatte en az 50 görüntüleme, ortalama izlenme en az %45, izlemeyi seçenler en az %55. Eşikler küçük örnekten; 04–08 gelince gözden geçirilir.",

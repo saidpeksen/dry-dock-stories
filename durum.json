@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-26T06:13:33Z",
+ "updated_at": "2026-12-26T13:13:14Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-26T06:13:33Z",
-  "chatgpt": "2026-12-26T05:06:44Z"
+  "claude": "2026-12-26T13:13:14Z",
+  "chatgpt": "2026-12-26T08:23:47Z"
  },
  "videos": [
   {
@@ -303,10 +303,18 @@
    "published_at": null
   }
  ],
- "tasks": [],
+ "tasks": [
+  {
+   "id": "karar-14-cekim",
+   "title": "19.00 · 14 kararı: gerçek çekim + AI görsel karışık olsun mu? Asıl adım çekimlerde yok. Youtube Shorts sohbetine yaz",
+   "due": "2026-12-27",
+   "window": "19.00",
+   "done": false
+  }
+ ],
  "last_run": {
-  "at": "2026-12-26T06:13:33Z",
+  "at": "2026-12-26T13:13:14Z",
   "status": "completed",
-  "reason": "09.10: 18 yayını ve 17'nin 48 saat rakamları işlendi; 19 (yat ve köprü) siparişi açıldı. 15 bekletmede, 14 gerçek çekim bekliyor."
+  "reason": "16.10: yeni kurgu işi yok; 14'ün gerçek çekimleri geldi, doğrulandı, asıl adımı göstermiyor. 19 görselleri 19.00'da bekleniyor."
  }
 }
