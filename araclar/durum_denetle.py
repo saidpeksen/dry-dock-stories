@@ -53,6 +53,12 @@ def check(raw):
         raise ValueError('runs bir nesne olmalı.')
     for name in ('claude', 'chatgpt'):
         when(runs.get(name), 'runs.' + name)
+    last_run = data.get('last_run')
+    if last_run is not None:
+        if not isinstance(last_run, dict) or last_run.get('status') not in ('completed', 'partial', 'failed'):
+            raise ValueError('last_run.status completed, partial veya failed olmalı.')
+        when(last_run.get('at'), 'last_run.at', True)
+        text(last_run.get('reason'), 'last_run.reason', 160)
     videos = data.get('videos')
     if not isinstance(videos, list) or len(videos) > MAX_VIDEOS:
         raise ValueError('videos en fazla %d satırlık bir liste olmalı.' % MAX_VIDEOS)
