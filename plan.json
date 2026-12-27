@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-27T06:13:25Z",
+ "updated_at": "2026-12-27T13:19:36Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
   "summary": "Aşama 1. On yedi Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23, 25 ve 26 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "19 (yat için köprü, Rotterdam; olay): 2. görsel yeniden üretilecek (ufukta başka bir şehrin silüeti var). 27 Aralık 16.00'dan önce gelirse aynı gün, gelmezse 28 Aralık sabahı onaya düşer.",
-   "14 (gemi taşıyan gemi): çekimler köprüde. Durum Merkezi'nin 26 Aralık 18.52 kaydına göre Said karışık görseli (gerçek çekim + etiketli AI) seçti; paket henüz yok.",
-   "28 Aralık: 18'in 48 saat rakamları işlenir, sıradaki sipariş (süreç) açılabilir. 15'in rakamları 29 Aralık. Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
+   "19 (yat için köprü, Rotterdam; olay): video hazır, onay bekliyor. 27 Aralık 19.00'a kadar onaylanırsa aynı akşam yayınlanır.",
+   "14 (gemi taşıyan gemi; süreç): karışık görsel seçildi (gerçek çekim + etiketli AI; Durum Merkezi, 26 Aralık 18.52). Eksik AI görsellerinin siparişi 28 Aralık sabahı açılabilir.",
+   "28 Aralık: 18'in 48 saat rakamları işlenir. 15'in rakamları 29 Aralık. Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
   ]
  },
  "calendar": [
   {
    "date": "2026-12-27",
-   "what": "19 (yat için köprü, Rotterdam) videosu 2. görsel yenilenirse 16.10 çalışmasında onaya düşer; yetişmezse 28 Aralık sabahı",
+   "what": "19 (yat için köprü, Rotterdam) videosu onayda; onaylanırsa 19.00'da yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {

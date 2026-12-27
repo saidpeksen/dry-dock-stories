@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-27T06:13:25Z",
+ "updated_at": "2026-12-27T13:19:36Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-27T06:13:25Z",
-  "chatgpt": "2026-12-26T16:19:25Z"
+  "claude": "2026-12-27T13:19:36Z",
+  "chatgpt": "2026-12-27T11:40:47Z"
  },
  "videos": [
   {
@@ -294,13 +294,16 @@
    "topic": "Bir şehir tek bir yat için neden köprü söker (Rotterdam, 2022)",
    "title": "Why Would a City Dismantle a Bridge for One Yacht?",
    "hook": "A shipyard wants a historic bridge taken apart. Just to let one yacht through.",
-   "stage": "kurgu",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-26T06:13:31Z",
-   "ready_at": null,
+   "ready_at": "2026-12-27T13:19:18Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 34.1,
+   "bytes": 32017055,
+   "sha256": "b4806863aaea3fa3a521d3fdafad091036ca4f2ad0d44d359f625478134caeca"
   }
  ],
  "tasks": [
@@ -309,12 +312,13 @@
    "title": "19.00 · 14 kararı: gerçek çekim + AI görsel karışık olsun mu? Asıl adım çekimlerde yok. Youtube Shorts sohbetine yaz",
    "due": "2026-12-27",
    "window": "19.00",
-   "done": false
+   "done": true,
+   "done_at": "2026-12-27T13:19:36Z"
   }
  ],
  "last_run": {
-  "at": "2026-12-27T06:13:25Z",
-  "status": "partial",
-  "reason": "09.10: 15 yayını işlendi. 19 kurgulanmadı: 2. görselde Köln silüeti var, yeniden üretilecek; yetişirse 16.10'da kurgu."
+  "at": "2026-12-27T13:19:36Z",
+  "status": "completed",
+  "reason": "16.10: 19 (yat için köprü) kurgulandı ve onaya sunuldu. 14 için yeni sipariş 28 Aralık sabahı açılabilir."
  }
 }
