@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-26T13:13:14Z",
+ "updated_at": "2026-12-27T06:13:25Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-26T13:13:14Z",
-  "chatgpt": "2026-12-26T08:23:47Z"
+  "claude": "2026-12-27T06:13:25Z",
+  "chatgpt": "2026-12-26T16:19:25Z"
  },
  "videos": [
   {
@@ -226,13 +226,13 @@
    "topic": "Dünyanın en büyük gemisi denize indirilirken neden takıldı (1857)",
    "title": "Why Did the World's Biggest Ship Get Stuck at Launch?",
    "hook": "Twelve thousand tons of ship began to slide toward the water. A few feet later, she stopped.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/TTbT6ZfFdng",
    "ordered_at": "2026-12-17T06:15:04Z",
    "ready_at": "2026-12-18T06:17:25Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-26T16:10:42Z",
    "seconds": 38.9,
    "bytes": 42411787,
    "sha256": "1c44a209039a62c6d5a0fc62c1a20573c0646ba31158ae084fa9bc0f0326d7a0"
@@ -294,7 +294,7 @@
    "topic": "Bir şehir tek bir yat için neden köprü söker (Rotterdam, 2022)",
    "title": "Why Would a City Dismantle a Bridge for One Yacht?",
    "hook": "A shipyard wants a historic bridge taken apart. Just to let one yacht through.",
-   "stage": "siparis",
+   "stage": "kurgu",
    "video": false,
    "youtube_url": null,
    "ordered_at": "2026-12-26T06:13:31Z",
@@ -313,8 +313,8 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-26T13:13:14Z",
-  "status": "completed",
-  "reason": "16.10: yeni kurgu işi yok; 14'ün gerçek çekimleri geldi, doğrulandı, asıl adımı göstermiyor. 19 görselleri 19.00'da bekleniyor."
+  "at": "2026-12-27T06:13:25Z",
+  "status": "partial",
+  "reason": "09.10: 15 yayını işlendi. 19 kurgulanmadı: 2. görselde Köln silüeti var, yeniden üretilecek; yetişirse 16.10'da kurgu."
  }
 }
