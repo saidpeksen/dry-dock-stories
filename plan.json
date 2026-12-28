@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-27T13:19:36Z",
+ "updated_at": "2026-12-28T06:14:18Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
-  "summary": "Aşama 1. On yedi Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23, 25 ve 26 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
+  "summary": "Aşama 1. On sekiz Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23, 25, 26 ve 27 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "19 (yat için köprü, Rotterdam; olay): video hazır, onay bekliyor. 27 Aralık 19.00'a kadar onaylanırsa aynı akşam yayınlanır.",
-   "14 (gemi taşıyan gemi; süreç): karışık görsel seçildi (gerçek çekim + etiketli AI; Durum Merkezi, 26 Aralık 18.52). Eksik AI görsellerinin siparişi 28 Aralık sabahı açılabilir.",
-   "28 Aralık: 18'in 48 saat rakamları işlenir. 15'in rakamları 29 Aralık. Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
+   "14 (gemi taşıyan gemi; süreç): sipariş 28 Aralık sabahı açıldı; görseller 19.00'da, video 29 Aralık'ta onaya düşer.",
+   "14'te gerçek çekim için şablona video bloğu ve bölüm bazında etiket gerekiyor; henüz yok. Yedek: beş AI görseli.",
+   "29 Aralık: 15'in 48 saat rakamları; 30 Aralık: 19'un rakamları. Kanal kararı 25. videoda (yaklaşık 5 Ocak 2027)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-27",
-   "what": "19 (yat için köprü, Rotterdam) videosu onayda; onaylanırsa 19.00'da yayınlanır",
+   "date": "2026-12-29",
+   "what": "14 (gemi taşıyan gemi) videosu onaya düşer; onaylanırsa 19.00'da yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {
@@ -172,8 +172,8 @@
      "done": true
     },
     {
-     "text": "19 · olay · Why Would a City Dismantle a Bridge for One Yacht? · Rotterdam, De Hef 2022 (yedek olay listesinden)",
-     "done": false
+     "text": "19 · olay · Why Would a City Dismantle a Bridge for One Yacht? · Rotterdam, De Hef 2022 (yedek olay listesinden) (yayınlandı, 27 Aralık)",
+     "done": true
     },
     {
      "text": "Yedek süreç: Why Are Ships Built in Giant Blocks?",
@@ -468,7 +468,20 @@
    "opening": "Sayı karşıtlığı (97.000 ton, 30 ton); soru biçimi",
    "published": "2026-12-25",
    "youtube_url": "https://youtube.com/shorts/kzjJP7iSbpk",
-   "note": "Tür: süreç. Gemi mühendisliği, demirleme. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
+   "note": "Tür: süreç. Gemi mühendisliği, demirleme. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (48,04 saatte). Etkileşimli görüntüleme (48 saat): 6",
+   "views_48h": 16,
+   "viewed_pct": 35.3,
+   "avg_view_pct": 37.9,
+   "likes": 0,
+   "subscribers": 0
+  },
+  {
+   "no": 19,
+   "topic": "Why would a city dismantle a bridge for one yacht? (Rotterdam, De Hef 2022)",
+   "opening": "Sıra dışı bir istek (köprünün sökülmesi); soru biçimi",
+   "published": "2026-12-27",
+   "youtube_url": "https://youtube.com/shorts/WDCmNQ1P2FI",
+   "note": "Tür: olay. Gemi teslimi, köprü engeli. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır."
   }
  ],
  "thresholds": [
