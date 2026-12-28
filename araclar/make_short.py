@@ -9,7 +9,8 @@ biçimi araclar/harita/HARITA.md'de. Blokta "image" de varsa harita üretilemedi
 Çıktılar: video.mp4 (tam kalite ana kopya), video-parca-NN.bin (köprü için bölünmüş ana kopya),
 onizleme.mp4 (yalnız onay için izleme kopyası, sıkıştırılmış).
 İlk kare başlığı ("headline") ve köşe etiketi ("label") yalnız şablonda (araclar/sablon) çizilir; bu yedek hat
-alanları kabul eder, çizmez ve rapor.json'a uyarı yazar."""
+alanları kabul eder, çizmez ve rapor.json'a uyarı yazar. Karma video veya blok etiketi varsa bu yedek hat
+işi hata ile durdurur; etiketsiz/yanlış görüntülü bir çıktı oluşturmaz."""
 import hashlib, json, re, subprocess, sys, os
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -137,7 +138,10 @@ def harita_bolumu(harita, frames, seg, out_dir, i):
     os.replace(gecici, seg)
 
 def main(spec_path, out_dir):
-    spec = json.load(open(spec_path)); os.makedirs(out_dir, exist_ok=True)
+    spec = json.load(open(spec_path))
+    if any("video" in b or "label" in b for b in spec["blocks"]):
+        sys.exit("Karma/Blok etiketli kurgu yalnız kurgu.py ile üretilir; etiketsiz yedeğe düşülmez.")
+    os.makedirs(out_dir, exist_ok=True)
     base = os.path.dirname(os.path.abspath(spec_path))
     k = Kokoro(MODEL, VOICES)
     voice, hiz = kanal_sesi(spec)
