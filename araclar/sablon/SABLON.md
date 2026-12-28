@@ -14,7 +14,7 @@ python3 -I araclar/sablon/kurgu.py spec.json out --still 30,300   # yalnız öni
 
 `spec.json`, `make_short.py` ile aynıdır (`voice`, `blocks`: `image` ya da `map` + `image`, `text`).
 Ses, seslendirme aralıkları ve ses düzeyi `make_short.py`'deki işlevlerle üretilir; yalnız görüntü şablondan gelir.
-Şablon hata verirse `kurgu.py` sıfırdan farklı kodla çıkar; zamanlanmış görev o zaman `make_short.py` ile devam eder.
+Şablon hata verirse `kurgu.py` sıfırdan farklı kodla çıkar; yalnız geleneksel görsel/harita işi ise zamanlanmış görev `make_short.py` ile devam eder. Karma video veya blok etiketi varsa yedek hatta düşülmez; hatayı düzelt, yeniden dene.
 
 ## İlk kare başlığı ve köşe etiketi (isteğe bağlı)
 
@@ -40,6 +40,45 @@ Ses, seslendirme aralıkları ve ses düzeyi `make_short.py`'deki işlevlerle ü
   Çizilen başlık ve etiket `rapor.json`'da `baslik` ve `etiket` olarak görünür.
 - Yedek hat (`make_short.py`) bu alanları kabul eder ama çizmez; `rapor.json`'da `uyarilar`'a yazar.
 - İlk kareye bakmak için: `--still 0,20,44`.
+
+## Karma kurgu: gerçek çekim + AI canlandırma
+
+`kurgu.py` tek videoda yerel video kesitleri (`video`) ve görselleri (`image`) destekler. Gerçek çekimin
+kullanılacağı anlatım bloğunda `video_start` ile saniye olarak başlangıç seç; isteğe bağlı `video_end` kaynakta
+geçilmemesi gereken son sınırdır. Kesit anlatımın hesaplanan blok süresi kadar, 30 fps'e dönüştürülür. Kesit
+kısa kalırsa hata verilir; hızlandırma, tekrar, yapay dondurma veya görsele sessizce düşme yapılmaz.
+Ayrı kaynak video parçalarını ilk önce doğru sırayla birleştirip kaynak manifestindekilerle toplam boyut ve SHA-256
+bakımından doğrula. Kullanım hakkı ve görsel içerik denetlenmeden `Actual footage` etiketini vermeyin.
+
+```json
+{
+  "headline": "SHIP ON A SHIP",
+  "blocks": [
+    {"image": "1.jpg", "label": true, "text": "A whole ship is sitting on another."},
+    {"video": "yukleme.mp4", "video_start": 3.0, "video_end": 19.0,
+     "video_fit": "contain", "label": "Actual footage", "text": "Watch the two vessels align."},
+    {"image": "3.jpg", "label": "AI reconstruction", "text": "The deck then rises."}
+  ]
+}
+```
+
+- `video` bir yerel dosya yoludur; `image` veya `map` ile aynı blokta bulunamaz. `video_start` varsayılanı 0;
+  `video_end` belirtilmezse kaynak dosyanın sonu sınırdır. Kaynak sesi silinir, mevcut anlatım ve altyazı kalır.
+- `video_fit`: `contain` (varsayılan, kadraj korunur, boşluklar koyu renktir) veya `cover` (merkez kırpma; ana
+  konu kaybolmadığını karelerle doğrula). Gerekirse uygun kesiti önce kadrajla, kaynak dosyaya dokunma.
+- **Video içeren spec'te her blokta `label` zorunlu.** `true` veya `"AI reconstruction"` canlandırma,
+  `"Actual footage"` gerçek çekim. Video bloğunun etiketi bu iki ifadeden biri olmalı; harita/şema için kısa
+  bir açıklama kullanılabilir. Gerçek görüntü için AI etiketi kullanılmaz; tüm videoya eski `label: true` verme.
+- Video giriş/çıkışı ve farklı etiketler arasında sert kesim uygulanır, eski görüntü yeni etiket altında görünmez.
+  Görsel-görsel ve aynı etiketli bölümlerde eski geçiş/marka görünümü korunur. `label` hiç olmayan eski
+  işler aynı örüntü ile çalışır. Yalnız blok etiketi kullanan (videosuz) işler de desteklenir.
+- Raporda `video_kesitleri` ile kullanılan dosya, kaynak aralığı, kare sayısı ve kadraj; `blok_etiketleri` ile
+  her bloğun etiket ve kare sınırları görülür. Sınırdan bir önceki ve ilk kareyi, hareketi, özgün sesin
+  yokluğunu, anlatım ve altyazıyı kontrol edin. Kısa kaynak/etiket hatasında yayınlanabilir çıktı saymayın.
+- #14: DVIDS 556751 yükleme/hizalama çekimini yalnız anlatıma uyan kesitte kullan; 572874 boşaltma çekimini yükleme
+  diye kullanma. Gövdede yazı/numara, tanınan kişi veya gömülü yazı olan kesitler mevcut siparişe uygun değilse
+  seçilmesin. Geçişte AI canlandırma açıkça etiketli kalır. Açıklamada gerçek çekim kaynağı ve DoD desteği
+  olmadığına dair not yer alsın. Tam karma kurgu için ayrı yayın onayı gerekir.
 
 ## Kelime zamanlaması
 
@@ -99,3 +138,14 @@ ses düzeyi ve altyazı denetlendi. Sonuç `SABLON.md`'nin sonunda.
 Ses ve hız `araclar/ses.json` dosyasından gelir (`af_heart`, 1.05). spec.json'da eski ses (`am_michael`) yazsa da
 araç kanal sesini kullanır ve çıktıda `ses: …` satırıyla bildirir. Eski sesi bilerek kullanmak için spec'e
 `"voice_lock": true` yaz. Şablon ve yedek hat (make_short.py) aynı ayarı kullanır.
+
+### Karma şablon denetimi (28 Aralık 2026)
+
+`python3 araclar/sablon/test_karma.py` ve `node --test araclar/sablon/test_shorts_timeline.mjs`:
+6 kontrol geçti. Video kesitinde kare sayısı, sesin çıkarılması, kısa/geçersiz kaynakların reddi, etiket sınırı ve eski
+şablon geçişi doğrulandı. Webpack/Remotion paketlemesi başarılı. #14'ün özgün DVIDS 556751 yükleme kaynağı beş
+parçadan toplam SHA-256 `01a8c68b9aaf9c6083ad361c77a1e073870483d553f5fba9d1eb7ad2faa84e72` ile birleştirildi;
+2,5–11,0 sn arasındaki 255 kare 1080×1920, 30 fps, sessiz çıktı. Bu kesit teknik denemedir, yayın dosyası değildir.
+Yerel test ortamı Chrome çalıştırmada OS izin engeli verdi; nihai Remotion karelerinin gerçek üretim ortamında
+`--still` ile kaynak geçişlerinde, ardından tam kurgu ile denetlenmesi gerekir. Başarısız karma üretim otomatik
+görsel yedeğe düşmesin.
