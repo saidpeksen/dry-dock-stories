@@ -3,9 +3,10 @@
 // vurgulu altyazı. Görsel blokları yavaş yakınlaşır/uzaklaşır; harita blokları araclar/harita bileşeniyle çizilir.
 // İsteğe bağlı (props'ta varsa): ilk kare başlığı (headline) ve sağ üst köşe etiketi (label). Yoksa hiçbir şey çizilmez.
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Audio, Easing, Img, Sequence, continueRender, cancelRender, delayRender, interpolate,
+import {AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, continueRender, cancelRender, delayRender, interpolate,
   staticFile, useCurrentFrame} from 'remotion';
 import {MapScene} from '../../harita/src/MapScene.jsx';
+import {cutBetween, blockLabelAtFrame, blockDuration} from './shortsTimeline.mjs';
 
 export const W = 1080, H = 1920;
 const GECIS = 8;                 // bölümler arası geçiş (kare)
@@ -33,6 +34,13 @@ const Gorsel = ({src, frames, zoomIn}) => {
     </AbsoluteFill>
   );
 };
+
+// Video, kurgu.py tarafından tam blok süresine önceden kırpılır; özgün ses taşınmaz.
+const Video = ({src}) => (
+  <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#05090e'}}>
+    <OffthreadVideo src={staticFile(src)} muted volume={0} style={{width: '100%', height: '100%', objectFit: 'contain'}} />
+  </AbsoluteFill>
+);
 
 // Bölüm girişi: kısa saydamlık geçişi ve hafif yaklaşma.
 const Gecis = ({ilk, children}) => {
@@ -168,24 +176,32 @@ const Altyazi = ({chunks}) => {
   );
 };
 
+// Gerçek/AI sınırında sert kesim: önceki görüntü yeni kaynağın etiketi altında görünmez.
+// Video bloklarında da (önceden tam süreye kırpıldığı için) taşma yapılmaz.
+const ActiveLabel = ({blocks, label}) => {
+  const f = useCurrentFrame();
+  const value = blockLabelAtFrame(blocks, label, f);
+  return value ? <Etiket metin={value} /> : null;
+};
+
 export const Shorts = ({blocks = [], chunks = [], audio, headline, label}) => (
   <AbsoluteFill style={{backgroundColor: '#05090e'}}>
     {blocks.map((b, i) => {
       const len = Math.max(1, b.end - b.start);
-      const dur = len + (i < blocks.length - 1 ? GECIS : 0);
+      const dur = blockDuration(blocks, i, GECIS);
       return (
         <Sequence key={i} from={b.start} durationInFrames={dur}>
-          <Gecis ilk={i === 0}>
+          <Gecis ilk={i === 0 || cutBetween(blocks[i-1], b)}>
             {b.kind === 'map'
               ? <MapScene {...b.map} frames={len} />
-              : <Gorsel src={b.src} frames={len} zoomIn={i % 2 === 0} />}
+              : b.kind === 'video' ? <Video src={b.src} /> : <Gorsel src={b.src} frames={len} zoomIn={i % 2 === 0} />}
           </Gecis>
         </Sequence>
       );
     })}
     <Katman />
     <Filigran />
-    {label ? <Etiket metin={label} /> : null}
+    <ActiveLabel blocks={blocks} label={label} />
     <Altyazi chunks={chunks} />
     {headline && headline.text ? (
       <Sequence from={0} durationInFrames={Math.max(1, headline.frames || 45)}>
