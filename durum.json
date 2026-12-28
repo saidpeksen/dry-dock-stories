@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-28T06:14:18Z",
+ "updated_at": "2026-12-28T13:12:27Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-28T06:14:18Z",
+  "claude": "2026-12-28T13:12:27Z",
   "chatgpt": "2026-12-27T16:09:11Z"
  },
  "videos": [
@@ -320,19 +320,10 @@
    "sha256": "b4806863aaea3fa3a521d3fdafad091036ca4f2ad0d44d359f625478134caeca"
   }
  ],
- "tasks": [
-  {
-   "id": "karar-14-cekim",
-   "title": "19.00 · 14 kararı: gerçek çekim + AI görsel karışık olsun mu? Asıl adım çekimlerde yok. Youtube Shorts sohbetine yaz",
-   "due": "2026-12-27",
-   "window": "19.00",
-   "done": true,
-   "done_at": "2026-12-27T13:19:36Z"
-  }
- ],
+ "tasks": [],
  "last_run": {
-  "at": "2026-12-28T06:14:18Z",
+  "at": "2026-12-28T13:12:27Z",
   "status": "completed",
-  "reason": "09.10: 19 yayında, 18'in 48 saat rakamları işlendi, 14 (gemi taşıyan gemi) siparişi açıldı."
+  "reason": "16.10: köprüde yeni dosya yok; 14'ün beş görseli bekleniyor (19.00). Plan notu güncellendi."
  }
 }
