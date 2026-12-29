@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-28T13:12:27Z",
+ "updated_at": "2026-12-29T06:19:50Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-28T13:12:27Z",
-  "chatgpt": "2026-12-27T16:09:11Z"
+  "claude": "2026-12-29T06:19:50Z",
+  "chatgpt": "2026-12-28T16:12:47Z"
  },
  "videos": [
   {
@@ -226,13 +226,16 @@
    "topic": "Bir gemi başka bir gemiyi sırtında nasıl taşır (ağır yük gemisi, 2017)",
    "title": "How Does One Ship Carry Another Ship on Its Back?",
    "hook": "A whole warship sits high and dry on another ship's deck. And no crane put her there.",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2026-12-28T06:14:18Z",
-   "ready_at": null,
+   "ready_at": "2026-12-29T06:19:50Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 37.4,
+   "bytes": 33614213,
+   "sha256": "108bd5a9e47bc4c437c1854e0f0931aec61a4c8de3e3aa2686fdbb9c5244d9e8"
   },
   {
    "no": 15,
@@ -322,8 +325,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-28T13:12:27Z",
+  "at": "2026-12-29T06:19:50Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni dosya yok; 14'ün beş görseli bekleniyor (19.00). Plan notu güncellendi."
+  "reason": "09.10: 14 karma kurguyla (gerçek çekim + AI) hazırlandı ve onaya sunuldu; 15'in 48 saat rakamları işlendi."
  }
 }
