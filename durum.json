@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-29T13:12:12Z",
+ "updated_at": "2026-12-30T06:15:24Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-29T13:12:12Z",
-  "chatgpt": "2026-12-28T16:12:47Z"
+  "claude": "2026-12-30T06:15:24Z",
+  "chatgpt": "2026-12-29T16:18:54Z"
  },
  "videos": [
   {
@@ -226,13 +226,13 @@
    "topic": "Bir gemi başka bir gemiyi sırtında nasıl taşır (ağır yük gemisi, 2017)",
    "title": "How Does One Ship Carry Another Ship on Its Back?",
    "hook": "A whole warship sits high and dry on another ship's deck. And no crane put her there.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/yptAMbTRAhI",
    "ordered_at": "2026-12-28T06:14:18Z",
    "ready_at": "2026-12-29T06:19:50Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-29T16:17:38Z",
    "seconds": 37.4,
    "bytes": 33614213,
    "sha256": "108bd5a9e47bc4c437c1854e0f0931aec61a4c8de3e3aa2686fdbb9c5244d9e8"
@@ -321,12 +321,26 @@
    "seconds": 34.1,
    "bytes": 32017055,
    "sha256": "b4806863aaea3fa3a521d3fdafad091036ca4f2ad0d44d359f625478134caeca"
+  },
+  {
+   "no": 20,
+   "slug": "20-warship-island",
+   "topic": "Bir savaş gemisi kendini nasıl ada gibi gösterdi (Java, 1942)",
+   "title": "How Did a Warship Disguise Itself as an Island?",
+   "hook": "This small green island was not here yesterday. And tonight, it will be gone.",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2026-12-30T06:14:50Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-29T13:12:12Z",
+  "at": "2026-12-30T06:15:24Z",
   "status": "completed",
-  "reason": "16.10: köprüde yeni dosya yok; 14'ün videosu hazır, bayt ve sha256 yeniden doğrulandı. Yayın penceresi 19.00."
+  "reason": "09.10: 14 yayında, arşiv doğrulandı; 19'un 48 saat rakamları işlendi; 20'nin (ada gibi görünen savaş gemisi) siparişi açıldı."
  }
 }
