@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T06:21:35Z",
+ "updated_at": "2026-12-31T13:11:51Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-31T06:21:35Z",
+  "claude": "2026-12-31T13:11:51Z",
   "chatgpt": "2026-12-30T16:10:59Z"
  },
  "videos": [
@@ -342,8 +342,8 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-31T06:21:35Z",
+  "at": "2026-12-31T13:11:51Z",
   "status": "completed",
-  "reason": "09.10: 20 (ada gibi görünen savaş gemisi) şablonla ve haritayla kurgulandı, onaya sunuldu."
+  "reason": "16.10: Köprüde yeni dosya yok; 20 yayın penceresini (19.00) bekliyor."
  }
 }
