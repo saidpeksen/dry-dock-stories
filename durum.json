@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T06:14:22Z",
+ "updated_at": "2027-01-01T13:14:03Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2027-01-01T06:14:22Z",
+  "claude": "2027-01-01T13:14:03Z",
   "chatgpt": "2026-12-31T16:23:12Z"
  },
  "videos": [
@@ -356,7 +356,7 @@
  ],
  "tasks": [],
  "last_run": {
-  "at": "2027-01-01T06:14:22Z",
+  "at": "2027-01-01T13:14:03Z",
   "status": "completed",
   "reason": "09.10: 20 yayında; 14'ün 48 saat rakamları işlendi; 21 (dev gemi blokları) siparişi açıldı."
  }
