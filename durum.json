@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T13:11:51Z",
+ "updated_at": "2027-01-01T06:14:22Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2026-12-31T13:11:51Z",
-  "chatgpt": "2026-12-30T16:10:59Z"
+  "claude": "2027-01-01T06:14:22Z",
+  "chatgpt": "2026-12-31T16:23:12Z"
  },
  "videos": [
   {
@@ -328,22 +328,36 @@
    "topic": "Bir savaş gemisi kendini nasıl ada gibi gösterdi (Java, 1942)",
    "title": "How Did a Warship Disguise Itself as an Island?",
    "hook": "This small green island was not here yesterday. And tonight, it will be gone.",
-   "stage": "onay",
-   "video": true,
-   "youtube_url": null,
+   "stage": "yayinda",
+   "video": false,
+   "youtube_url": "https://youtube.com/shorts/uUeQV10pll0",
    "ordered_at": "2026-12-30T06:14:50Z",
    "ready_at": "2026-12-31T06:21:16Z",
    "approved_at": null,
-   "published_at": null,
+   "published_at": "2026-12-31T16:14:42Z",
    "seconds": 36.9,
    "bytes": 32554227,
    "sha256": "f1fb050b858b14a55128d412ddf1a5cc6b60f3048a46cab66c2f9a982357544d"
+  },
+  {
+   "no": 21,
+   "slug": "21-giant-blocks",
+   "topic": "Gemiler neden dev bloklar hâlinde yapılır (blok inşa)",
+   "title": "Why Are Ships Built in Giant Blocks?",
+   "hook": "These workers are fitting pipes to a ceiling. So why are they standing on it?",
+   "stage": "siparis",
+   "video": false,
+   "youtube_url": null,
+   "ordered_at": "2027-01-01T06:14:00Z",
+   "ready_at": null,
+   "approved_at": null,
+   "published_at": null
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2026-12-31T13:11:51Z",
+  "at": "2027-01-01T06:14:22Z",
   "status": "completed",
-  "reason": "16.10: Köprüde yeni dosya yok; 20 yayın penceresini (19.00) bekliyor."
+  "reason": "09.10: 20 yayında; 14'ün 48 saat rakamları işlendi; 21 (dev gemi blokları) siparişi açıldı."
  }
 }

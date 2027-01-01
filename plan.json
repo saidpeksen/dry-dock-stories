@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "kind": "plan",
- "updated_at": "2026-12-31T06:21:35Z",
+ "updated_at": "2027-01-01T06:14:22Z",
  "title": "Dry Dock Stories – Uzun Vadeli Plan",
  "goal": "YouTube İş Ortaklığı Programı'na girip uzun videolardan reklam geliri almak. Gerçekçi ilk reklam geliri 12 ay ve üzeri; bir uzun video sıçrarsa daha erken. Bu kanal kısa vadeli gelir ihtiyacını karşılamaz. Shorts kanalı tanıtır, uzun videolar gelir eşiğini doldurur.",
  "now": {
-  "summary": "Aşama 1. On dokuz Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23, 25, 26, 27 ve 29 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
+  "summary": "Aşama 1. Yirmi Shorts yayında (19, 21, 23, 30 Kasım; 2, 6, 9, 10, 14, 17, 20, 23, 25, 26, 27, 29 ve 31 Aralık); 04'ten itibaren soru biçimi, 06'dan itibaren ilk kare başlığı. Konular sırayla: bir süreç sorusu, bir olay sorusu.",
   "next": [
-   "20 (ada gibi görünen savaş gemisi; olay; haritalı): 31 Aralık sabahı onaya sunuldu; 19.00'a kadar onaylanırsa bu akşam yayınlanır.",
-   "14'ün 48 saat rakamları: okuma 31 Aralık 19.17'den sonra; 1 Ocak 09.10 çalışmasında işlenir. Aynı sabah 21'in siparişi (süreç sorusu).",
+   "21 (dev gemi blokları; süreç): 1 Ocak'ta sipariş açıldı; görseller bu akşam gelirse 2 Ocak sabahı onaya sunulur, 19.00'a kadar onaylanırsa aynı akşam yayınlanır.",
+   "20'nin 48 saat rakamları: okuma 2 Ocak 19.15'ten sonra; 3 Ocak 09.10 çalışmasında işlenir. Aynı sabah 22'nin siparişi (olay sorusu).",
    "Kanal kararı 25. videoda (gün aşırı düzenle yaklaşık 10 Ocak 2027; yayın sırası gecikirse kayar)."
   ]
  },
  "calendar": [
   {
-   "date": "2026-12-31",
-   "what": "20 (ada gibi görünen savaş gemisi) videosu onaya düşer; onaylanırsa 19.00'da yayınlanır",
+   "date": "2027-01-02",
+   "what": "21 (dev gemi blokları) videosu onaya düşer; onaylanırsa 19.00'da yayınlanır",
    "you": "Videoyu izleyip onaylamak"
   },
   {
@@ -176,7 +176,11 @@
      "done": true
     },
     {
-     "text": "Yedek süreç: Why Are Ships Built in Giant Blocks?",
+     "text": "20 · olay · How Did a Warship Disguise Itself as an Island? · Java, 1942 · harita (yayınlandı, 31 Aralık)",
+     "done": true
+    },
+    {
+     "text": "21 · süreç · Why Are Ships Built in Giant Blocks? · blok inşa (yedek süreç listesinden)",
      "done": false
     }
    ]
@@ -434,7 +438,12 @@
    "opening": "Tek bir şaşırtıcı görüntü ve eleme (vinç yok); soru biçimi",
    "published": "2026-12-29",
    "youtube_url": "https://youtube.com/shorts/yptAMbTRAhI",
-   "note": "Tür: süreç. Gemi mühendisliği, ağır yük taşıma. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi). Harita: hayır. Karma kurgu: gerçek çekim ve AI görsel, ayrı etiketli."
+   "note": "Tür: süreç. Ağır yük taşıma. Şablon: evet. Başlık: evet. Harita: hayır. Karma kurgu: gerçek çekim ve AI görsel, ayrı etiketli. 48 saat rakamları ChatGPT'nin Studio'dan okuduğu değer (yaklaşık 48,09 saatte). Etkileşimli görüntüleme (48 saat): 8",
+   "views_48h": 21,
+   "viewed_pct": 50.0,
+   "avg_view_pct": 72.4,
+   "likes": 2,
+   "subscribers": 0
   },
   {
    "no": 15,
@@ -500,6 +509,14 @@
    "avg_view_pct": 50.2,
    "likes": 0,
    "subscribers": 0
+  },
+  {
+   "no": 20,
+   "topic": "How did a warship disguise itself as an island? (Java, 1942)",
+   "opening": "Gizemli görüntü ve zaman (dün yoktu); soru biçimi",
+   "published": "2026-12-31",
+   "youtube_url": "https://youtube.com/shorts/uUeQV10pll0",
+   "note": "Tür: olay. Kamuflaj ve kaçış. Harita: evet. Şablon: evet. Başlık: evet (ilk kare başlığı ve köşe etiketi)."
   }
  ],
  "thresholds": [
