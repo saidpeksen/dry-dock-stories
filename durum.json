@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T13:14:03Z",
+ "updated_at": "2027-01-02T06:17:49Z",
  "channel": "Dry Dock Stories",
  "runs": {
-  "claude": "2027-01-01T13:14:03Z",
-  "chatgpt": "2026-12-31T16:23:12Z"
+  "claude": "2027-01-02T06:17:49Z",
+  "chatgpt": "2027-01-01T16:08:48Z"
  },
  "videos": [
   {
@@ -345,19 +345,22 @@
    "topic": "Gemiler neden dev bloklar hâlinde yapılır (blok inşa)",
    "title": "Why Are Ships Built in Giant Blocks?",
    "hook": "These workers are fitting pipes to a ceiling. So why are they standing on it?",
-   "stage": "siparis",
-   "video": false,
+   "stage": "onay",
+   "video": true,
    "youtube_url": null,
    "ordered_at": "2027-01-01T06:14:00Z",
-   "ready_at": null,
+   "ready_at": "2027-01-02T06:17:40Z",
    "approved_at": null,
-   "published_at": null
+   "published_at": null,
+   "seconds": 36.6,
+   "bytes": 33953892,
+   "sha256": "4a5905c91484725cee60fae3a8919f4675aae4bc0779175ea3043ec97fe7e56a"
   }
  ],
  "tasks": [],
  "last_run": {
-  "at": "2027-01-01T13:14:03Z",
+  "at": "2027-01-02T06:17:49Z",
   "status": "completed",
-  "reason": "16.10: Köprüde yeni dosya yok; 21'in görselleri bekleniyor (19.00)."
+  "reason": "09.10: 21 (dev gemi blokları) şablonla kurgulandı, onaya sunuldu."
  }
 }
